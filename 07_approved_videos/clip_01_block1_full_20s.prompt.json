@@ -1,0 +1,64 @@
+{
+  "clip_id": "clip_01_block1_full_20s",
+  "storyboard_slot": "Block 1 full: 0:00-0:18 (+3s fade-in from black = 20s total, updated 3-page storyboard)",
+  "status": "approved_draft_active",
+  "video_file": "07_approved_videos/clip_01_block1_full_20s.mp4",
+  "tool": "omni_ref_video",
+  "draft_model": "kling-video-v4_0_flash",
+  "draft_resolution": "720p",
+  "draft_credits_consumed": 120.0,
+  "draft_generation_id": "AZLocS8-tolWmlLmTgl9x-2CFfqZk1bMGilTItGnQM1QHWwdBTKjewpdMLS0scdYrvKqilZq",
+  "recommended_final_upgrade": {
+    "tool": "omni_ref_video",
+    "model": "kling-video-v4_0",
+    "resolution": "1080p",
+    "note": "Or 4k for big-screen/broadcast delivery. Re-upload the 6 local reference images below via file_upload and run with this exact prompt."
+  },
+  "parameters": {
+    "duration": "20",
+    "aspect_ratio": "16:9",
+    "imageCount": "1",
+    "prefer_multi_shots": "true",
+    "enable_audio": "true",
+    "keepOriginalSound": "false"
+  },
+  "references": [
+    {
+      "slot": "image_1",
+      "prompt_tag": "图片1",
+      "local_path": "01_intro_00_18/shot_01_01_village_00_03.jpg",
+      "role": "Shot 1 (0-5.5s): snowy modern Russian village street based on Streletskoye"
+    },
+    {
+      "slot": "image_2",
+      "prompt_tag": "图片2",
+      "local_path": "01_intro_00_18/shot_01_02_kindergarten_03_06.jpg",
+      "role": "Shot 2 (5.5-8.5s): Russian kindergarten music hall circle dance around New Year tree"
+    },
+    {
+      "slot": "image_3",
+      "prompt_tag": "图片3",
+      "local_path": "01_intro_00_18/shot_01_03_policeman_walk_06_09.jpg",
+      "role": "Shot 3 (8.5-11.5s): village policeman walking calmly without phone + elderly couple in background"
+    },
+    {
+      "slot": "image_4",
+      "prompt_tag": "图片4",
+      "local_path": "01_intro_00_18/shot_01_04_shop_checkout_09_12.jpg",
+      "role": "Shot 4 (11.5-14.5s): real Dmitrievka village grocery store checkout with shopkeeper and elderly customer"
+    },
+    {
+      "slot": "image_5",
+      "prompt_tag": "图片5",
+      "local_path": "01_intro_00_18/shot_01_05_goat_looks_latch_12_15.jpg",
+      "role": "Shot 5 (14.5-17.2s): snowy courtyard with hostess feeding hay and goat staring thoughtfully at gate latch"
+    },
+    {
+      "slot": "image_6",
+      "prompt_tag": "图片6",
+      "local_path": "01_intro_00_18/shot_01_06_kitchen_slicing_15_18.jpg",
+      "role": "Shot 6 (17.2-20s): modern Russian kitchen with man focused on slicing cucumber for Olivier salad"
+    }
+  ],
+  "prompt": "Live-action Russian New Year cinema film, 16:9, 20 seconds total across six connected shots strictly preserving the exact characters, faces, clothing, locations, and realistic contemporary Russian village cinematography of 图片1 through 图片6.\nShot 1 (0-5.5s): Starts on pure pitch black at 0s, then performs a slow smooth cinema fade-in over the first 3 seconds (0-3s) gradually revealing the wide snowy Russian village street from 图片1; from 3-5.5s the camera glides smoothly forward down the quiet snowy street past brick houses with warm glowing windows and gentle chimney smoke rising into the winter sky. Soft calm festive New Year orchestral music fades in gently from 0-3s with no speech; at 3s a warm, deep, kindly elderly Russian grandfather storyteller voice (like traditional Russian Ded Moroz, rich gentle baritone, clear authentic native Russian diction) begins speaking calmly in Russian: \"В трёх сёлах жизнь шла своим чередом.\"\nShot 2 (5.5-8.5s): Clean cut to the bright Russian kindergarten music hall from 图片2. The joyful children in white snowflake dresses and plush bunny costumes laugh happily, hold hands, and skip in a lively circle around the glowing decorated New Year tree while the smiling teacher claps in rhythm; gentle lateral tracking shot. Audio: cheerful kindergarten matinee melody and natural happy children's giggles; narrator pauses quietly.\nShot 3 (8.5-11.5s): Clean cut to the snowy village street from 图片3. The exact Russian village police officer in his navy winter uniform and fur ushanka walks calmly and steadily forward down the snowy road with a warm smile and empty hands (no phone), while the elderly couple strolls in the snowy background; smooth tracking shot. Audio: crisp crunching footsteps in snow.\nShot 4 (11.5-14.5s): Clean cut to the real rural grocery store checkout counter from 图片4. The exact smiling shopkeeper in her burgundy vest scans the milk carton and warmly hands coins of change to the cheerful elderly grandmother customer; gentle slow push-in. Audio: crisp cash register beep and subtle cozy store ambiance; the kindly grandfather narrator voiceover resumes calmly: \"Кто-то работал,\"\nShot 5 (14.5-17.2s): Clean cut to the snowy rural courtyard from 图片5. The smiling homemaker woman offers hay to her fluffy white goat, while the white goat turns its head left and stares intently and thoughtfully straight at the closed metal sliding latch on the wooden gate; subtle push-in. Audio: soft goat bleating and quiet winter yard ambiance; the grandfather narrator continues warmly: \"кто-то готовился к празднику,\"\nShot 6 (17.2-20s): Clean cut to the cozy modern Russian kitchen from 图片6. The exact man in the plaid flannel shirt concentrates carefully, slicing neat even green rounds of fresh cucumber on the wooden cutting board beside the Olivier salad bowl and tangerines; gentle slow push-in. Audio: crisp rhythmic knife chops on the wooden board; the grandfather narrator finishes calmly verbatim: \"а кто-то просто наслаждался зимними днями.\" Narrator stops completely and cleanly right after \"днями.\" with strict vocal silence to the end — zero extra words, zero added syllables, no on-screen text, no subtitles, no watermarks."
+}

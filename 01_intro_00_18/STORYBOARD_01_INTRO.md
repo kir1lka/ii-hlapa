@@ -1,107 +1,72 @@
-# 🎬 Раскадровка Блока 1 — «Ничего не предвещало…» (`0:00–0:18`)
+# 🎬 Обновлённая раскадровка Блока 1 — «Обычный день в трёх сёлах» (`0:00–0:18`)
 **Папка:** `01_intro_00_18/`  
-**Общая длительность блока:** 18 секунд (6 сцен по 3 секунды)  
-**Визуальный стиль:** Современное российское село (Белгородская область / Яковлевский округ), живое игровое кино (ARRI Alexa 35mm), зимний свет, контраст чистого снега и тёплого домашнего света.  
-**Состав персонажей блока (расширенный, включая пожилых жителей!):**
-- Пожилая сельская пара / дедушка и бабушка (улица, крыльцо дома рядом с внуками у снеговика, прохожая бабушка рядом с участковым)
-- Двое детей (6–7 лет, лепят снеговика)
-- Малыши в костюмах снежинок и зайцев + воспитательница (детский сад)
-- Участковый (`01_04_policeman_ref.jpg`)
-- Хозяйка и белая коза (`01_05_hostess_and_goat_ref.jpg`)
-- Мужчина в клетчатой рубашке (`01_06_man_kitchen_ref.jpg`)
-
-> 📌 Визуальная сводка всех 6 кадров в одном листе: `STORYBOARD_SHEET_01_INTRO.jpg`
+**Общая длительность блока:** 18 секунд (6 сцен по 3 секунды, строго по новой 3-страничной раскадровке)  
+**Визуальный лист всех 6 готовых кадров:** `STORYBOARD_SHEET_01_INTRO.jpg`  
+**Диктор на весь блок (`0:00–0:18`):**  
+> *«В трёх сёлах жизнь шла своим чередом. Кто-то работал, кто-то готовился к празднику, а кто-то просто наслаждался зимними днями…»*
 
 ---
 
 ## Кадр 1.1 (`0:00–0:03`) — Общий план заснеженного села
-- **План / Камера:** Общий план (Wide / Slow Aerial-Street Glide), плавный наезд вдоль расчищенной улицы современного села.
-- **Действие:** Тихая заснеженная улица современного российского села: аккуратные кирпичные и облицованные дома, крыши из металлочерепицы, из труб медленно поднимается белый дымок. Вдоль калиток неспешно идёт пожилая пара (бабушка в пуховом платке и зимнем пальто, дедушка в тёплой куртке и меховой шапке), обмениваются спокойными улыбками — мирная предновогодняя атмосфера.
-- **Звук / Диктор:** Спокойная тёплая новогодняя музыка.  
-  Диктор: *«В трёх сёлах жизнь шла своим чередом...»*
-- **Файлы для Kling AI:**
-  - `Start Frame`: `01_01_village_street_start.jpg`
-- **Промпт для Kling AI (3–5s):**
+- **Готовый стартовый кадр (Nano Banana, на базе реальной улицы Стрелецкого):** `shot_01_01_village_00_03.jpg`
+- **Действие:** Общий план заснеженного села. Уютные современные кирпичные дома, ели и берёзы в снегу, тихая зимняя улица, тёплый свет в окнах, мягкий дым из труб.
+- **Звук:** Спокойная новогодняя музыка (и при необходимости 3-секундный выход из чёрного + начало диктора).
+- **Промпт для Kling AI (`image_to_video` или `omni_ref_video`, Start/Ref = `shot_01_01_village_00_03.jpg`):**
 ```text
-Slow smooth cinematic glide forward down this quiet snow-covered modern Russian village street at winter late afternoon twilight. Soft wisps of white chimney smoke drift calmly upward from brick houses into the frosty sky, warm golden light glows from double-glazed house windows and streetlamps. Near a neat front gate in the mid-ground, a warm friendly elderly Russian couple in practical winter coats, wool scarf and winter fur hat walk unhurriedly together enjoying the peaceful snow. Subtle drifting snowflakes, ARRI Alexa 35mm live-action cinema realism, steady smooth camera movement.
+Slow smooth cinematic glide forward along the quiet snow-covered modern Russian village street of 图片1 at winter twilight. Gentle chimney smoke drifts calmly upward into the winter sky, warm golden light glows inside house windows and streetlamps, light snowflakes drift peacefully through the frosty air. Calm festive New Year orchestral music, realistic 35mm Russian cinema, no on-screen text.
 ```
 
 ---
 
-## Кадр 1.2 (`0:03–0:06`) — Дети лепят снеговика (и пожилые соседи/дедушка рядом)
-- **План / Камера:** Средний план (Medium Shot), лёгкий живой наезд с рук (gentle handheld push-in).
-- **Действие:** Перед современным кирпичным сельским домом двое детей (мальчик ~7 лет и девочка ~6 лет в современных зимних комбинезонах, шапках с помпонами и варежках) заканчивают снеговика. Мальчик с полной серьёзностью водружает оранжевую морковку-нос, девочка заботливо поправляет полосатый вязаный шарф. На расчищенном крыльце / у калитки чуть позади с доброй улыбкой наблюдает и подсказывает дедушка (или бабушка с дедушкой) в тёплых зимних куртках.
-- **Звук:** Детский звонкий смех, хруст свежего снега.
-- **Файлы для Kling AI:**
-  - `@Scene` (Reference): `01_01_village_street_start.jpg`
-- **Промпт для Kling AI (3–5s):**
+## Кадр 1.2 (`0:03–0:06`) — Детский сад: хоровод вокруг ёлки
+- **Готовый стартовый кадр (Nano Banana):** `shot_01_02_kindergarten_03_06.jpg`
+- **Действие:** Музыкальный зал детского сада. Дети в костюмах белых снежинок и плюшевых зайцев играют, смеются и весело кружатся в хороводе вокруг украшенной новогодней ёлки, рядом улыбающаяся воспитательница хлопает в ладоши.
+- **Звук:** Детский смех, весёлая музыка утренника.
+- **Промпт для Kling AI (Start/Ref = `shot_01_02_kindergarten_03_06.jpg`):**
 ```text
-Cinematic live-action medium shot in the snowy front yard of a neat contemporary Russian brick house matching @Scene during crisp winter daylight. Two cheerful Russian children (a 7-year-old boy and 6-year-old girl in realistic modern winter snowsuits, knit hats, and mittens) are finishing a classic snowman: the boy concentrates earnestly while pressing an orange carrot nose into the snowman, and the girl happily adjusts a warm striped knitted scarf around its neck. Slightly behind them by the house porch steps, their kind smiling 70-year-old Russian grandfather and grandmother in warm winter jackets and knit hats watch fondly and laugh. Rosy cheeks, frosty breath, ARRI Alexa 35mm Russian family film realism.
+Warm joyful live-action medium-wide shot starting from 图片1 inside the bright Russian kindergarten music hall. The 4-5 year old children in sparkly white snowflake dresses and plush bunny costumes laugh happily, hold hands, and skip cheerfully in a circle around the glowing decorated New Year fir tree while the smiling teacher claps along in rhythm. Smooth gentle lateral tracking camera, warm daylight from the snowy windows, cheerful kindergarten New Year piano music and lively natural children's laughter, no spoken narration, 35mm cinema.
 ```
 
 ---
 
-## Кадр 1.3 (`0:06–0:09`) — Детский сад: репетиция новогоднего утренника
-- **План / Камера:** Средне-общий план (Medium-Wide), мягкое боковое движение камеры.
-- **Действие:** Классический музыкальный зал современного российского детского сада с большой нарядной ёлкой и пианино. 5–6 малышей (4–5 лет) в костюмах белых снежинок и плюшевых зайчиков старательно повторяют движения хоровода. Один очаровательный «заяц» на переднем плане увлечённо кружится и машет лапками совсем не в ту сторону. Добрая воспитательница (~35 лет) с улыбкой наклоняется и мягко разворачивает «зайца» в нужную сторону.
-- **Звук:** Лёгкая праздничная музыка детского утренника, смех.
-- **Файлы для Kling AI:**
-  - `Start Frame` / `@Scene`: `01_03_kindergarten_hall.jpg`
-- **Промпт для Kling AI (3–5s):**
+## Кадр 1.3 (`0:06–0:09`) — Участковый спокойно идёт по заснеженной улице
+- **Готовый стартовый кадр (Nano Banana, на базе реальной улицы + наш участковый):** `shot_01_03_policeman_walk_06_09.jpg`
+- **Действие:** Участковый полиции в зимней форме РФ спокойно и неспешно идёт по заснеженной улице села **(без телефона — телефон теперь только в 0:52–0:55!)**. На заднем плане спокойно прогуливаются пожилые жители села.
+- **Звук:** Спокойный хруст шагов по снегу.
+- **Промпт для Kling AI (Start/Ref = `shot_01_03_policeman_walk_06_09.jpg`):**
 ```text
-Cinematic live-action medium-wide shot inside this exact bright Russian kindergarten music hall decorated with a tall glowing New Year fir tree and upright piano. Six adorable 4-year-old Russian preschoolers in classic matinee costumes — little girls in white sparkly snowflake dresses and boys in cute white plush bunny outfits with tall soft ears — dance together in rehearsal. One earnest little bunny boy in the foreground joyfully dances facing the wrong direction out of sync; a warm smiling 35-year-old Russian kindergarten teacher bends down gently and softly guides him back toward the group. Warm daylight from the snowy windows, authentic 35mm Russian family cinema.
+Smooth cinematic medium-wide tracking shot starting from 图片1 on the snow-covered modern Russian village street in crisp winter daylight. The friendly Russian village police officer in his navy winter uniform and fur ushanka walks calmly and steadily forward down the snowy road with a warm peaceful smile and empty hands (no smartphone), while the elderly village couple strolls leisurely along the snowy road behind him amid light drifting snow. Audio: crisp natural footsteps crunching in snow and soft winter breeze, no speech, 35mm live-action cinema.
 ```
 
 ---
 
-## Кадр 1.4 (`0:09–0:12`) — Участковый идёт по улице и читает уведомление
-- **План / Камера:** Средний план с сопровождением (Medium Tracking Shot).
-- **Действие:** Дружелюбный сельский участковый в современной зимней форме полиции РФ идёт по заснеженной улице, приветливо кивает проходящей мимо пожилой женщине с авоськой/сумкой, затем слышит сигнал телефона. Достаёт смартфон, останавливается, перечитывает сообщение, тепло и удивлённо улыбается и разворачивается в другую сторону.
-- **Звук:** Чёткий звук уведомления на телефоне, скрип снега под шагами.
-- **Файлы для Kling AI:**
-  - `@Element1`: `01_04_policeman_ref.jpg`
-  - `@Scene`: `01_01_village_street_start.jpg`
-- **Промпт для Kling AI (3–5s):**
+## Кадр 1.4 (`0:09–0:12`) — Сельский магазин (реальная касса Дмитриевки!)
+- **Готовый стартовый кадр (Nano Banana, на базе реального фото кассы `село дмитриевка/магазин/IMG_20261215_154533.jpg`):** `shot_01_04_shop_checkout_09_12.jpg`
+- **Действие:** Сельский магазин. Наша продавщица дружелюбно обслуживает пожилую покупательницу, пробивает пакет молока на кассе и с улыбкой передаёт сдачу.
+- **Звук:** Звон кассы, короткий тёплый фоновый диалог / доброжелательная атмосфера магазина.
+- **Промпт для Kling AI (Start/Ref = `shot_01_04_shop_checkout_09_12.jpg`):**
 ```text
-Cinematic live-action medium tracking shot of @Element1 (the friendly 38-year-old Russian village police officer in his dark navy Russian police winter jacket and fur ushanka) walking calmly along the snowy modern Russian village street @Scene. He nods politely to a smiling elderly village grandmother in a warm wool coat and shawl passing by on the sidewalk, then pulls his smartphone from his pocket, stops mid-stride, reads a notification, re-reads it with amused surprise, breaks into a warm genuine smile, and pivots to change direction. Crisp winter daylight, brick village houses softly out of focus behind him, 35mm cinema realism.
+Warm authentic live-action medium shot starting from 图片1 inside the real modern Russian village grocery store. The friendly shopkeeper woman in her burgundy vest scans the milk carton at the cash register and warmly hands coins of change into the smiling elderly grandmother's hand as they exchange cheerful nods over the bread and grocery bag on the counter. Subtle handheld camera push-in, warm store lighting, audio of cash register beep/chime and quiet warm natural shop ambiance, 35mm Russian cinema, no readable garbled text.
 ```
 
 ---
 
-## Кадр 1.5 (`0:12–0:15`) — Хозяйка во дворе и самостоятельный побег козы
-- **План / Камера:** Средний план (Medium-Wide), фокус на деревянную калитку с металлическим засовом на переднем плане, хозяйка — на среднем плане у сарая.
-- **Действие:** Уютный заснеженный двор современного сельского дома с зелёным забором из профнастила. Хозяйка на секунду отворачивается у кирпичного сарая поправить ведро. В это мгновение пушистая белая коза на переднем плане ловко поддевает носом металлический засов на деревянной калитке, толкает калитку и с максимально деловым видом бодро вышагивает за ворота на улицу.
-- **Звук / Диктор:** Металлический скрип засова, короткое победное блеяние козы.  
-  Диктор: *«Кто-то занимался хозяйством...»*
-- **Файлы для Kling AI:**
-  - `@Element1`: `01_05_hostess_and_goat_ref.jpg`
-  - `@Scene` (`Start Frame` / Reference): `01_05_yard_and_gate.jpg`
-- **Промпт для Kling AI (3–5s):**
+## Кадр 1.5 (`0:12–0:15`) — Хозяйка во дворе и задумчивая коза у засова
+- **Готовый стартовый кадр (Nano Banana):** `shot_01_05_goat_looks_latch_12_15.jpg`
+- **Действие:** Хозяйка в заснеженном сельском дворе заботливо угощает сеном белую козу, а коза хитро и задумчиво косится прямо на металлический засов деревянной калитки *(побег будет позже — в `0:39–0:43`!)*.
+- **Звук:** Мягкое блеяние козы, тихие звуки зимнего двора.
+- **Промпт для Kling AI (Start/Ref = `shot_01_05_goat_looks_latch_12_15.jpg`):**
 ```text
-Cinematic live-action comedic shot inside this exact snowy modern Russian village courtyard @Scene with a dark green metal fence, wooden gate with metal sliding bolt, and brick shed. In the background near the shed, the woman from @Element1 turns her back for a brief second to set down a bucket. In the foreground right by the wooden gate, the clever fluffy white goat from @Element1 stretches its neck, deftly nudges open the metal sliding latch with its muzzle, swings the wooden gate ajar, and trots briskly and purposefully right out through the gate onto the snowy street while the hostess remains oblivious. Realistic crisp winter daylight, smooth pan following the goat, 35mm Russian comedy cinema.
+Lighthearted cinematic live-action medium shot starting from 图片1 in the snowy modern Russian village courtyard. The smiling homemaker woman gently offers hay to her fluffy white goat, while the white goat ignores the hay for a beat, slowly turning its head left to stare intently and thoughtfully right at the closed metal sliding bolt on the wooden gate with comical curiosity. Subtle camera push-in emphasizing the goat's gaze toward the latch, crisp winter daylight, audio of soft goat bleating and quiet winter yard ambiance, no speech, 35mm Russian comedy film.
 ```
 
 ---
 
-## Кадр 1.6 (`0:15–0:18`) — Кухня: один торжественный кружочек огурца в оливье
-- **План / Камера:** Средне-крупный план (Medium Close-Up), акцент на руки, разделочную доску, один кружочек огурца и миску оливье.
-- **Действие:** Уютная современная российская кухня (бежево-деревянные шкафы, снежинки и гирлянда на пластиковом окне, мандарины на столе). Мужчина в клетчатой рубашке с абсолютно серьёзным торжественным лицом отрезает ровно один идеальный кружочек свежего огурца, бережно укладывает его сверху на стеклянную миску с оливье, словно завершил кулинарный шедевр, аккуратно кладёт нож на доску и выходит из кадра.
-- **Звук / Диктор:** Один выразительный стук ножа о доску. Короткая комичная пауза.  
-  Диктор: *«Кто-то готовился к празднику...»*
-- **Файлы для Kling AI:**
-  - `@Element1`: `01_06_man_kitchen_ref.jpg`
-  - `@Scene` (`Start Frame` / Reference): `01_06_kitchen_olivier.jpg`
-- **Промпт для Kling AI (3–5s):**
+## Кадр 1.6 (`0:15–0:18`) — Кухня: сосредоточенная нарезка огурца
+- **Готовый стартовый кадр (Nano Banana):** `shot_01_06_kitchen_slicing_15_18.jpg`
+- **Действие:** Уютная современная российская кухня (снежинки на окне, миска оливье, зелёный горошек, мандарины). Мужчина сосредоточенно и ровно нарезает свежий огурец на разделочной доске для новогоднего салата.
+- **Звук:** Выразительный ритмичный стук ножа о разделочную доску.
+- **Промпт для Kling AI (Start/Ref = `shot_01_06_kitchen_slicing_15_18.jpg`):**
 ```text
-Cinematic live-action comedic medium close-up inside this exact cozy modern Russian kitchen @Scene with beige wood cabinets, snowy PVC window with paper snowflakes and fairy lights, tangerines, and a glass bowl of Olivier salad on the table. @Element1 (the 40-year-old Russian man in a plaid shirt) stands solemnly at the wooden cutting board, makes ONE crisp decisive cut slicing a single round of fresh green cucumber, picks up that lone slice with comical culinary reverence, places it ceremoniously right on top of the Olivier salad, neatly lays the knife down on the board, and calmly walks out of frame. Warm cozy home tungsten lighting, sharp detail, ARRI Alexa 35mm film realism.
+Cozy cinematic live-action medium shot starting from 图片1 inside the warm modern Russian home kitchen with snowy window, paper snowflakes, fairy lights, Olivier salad bowl, and tangerines. The 40-year-old Russian man in his plaid flannel shirt concentrates carefully, slicing neat even green rounds of fresh cucumber on the wooden cutting board with a kitchen knife. Gentle smooth push-in camera, warm kitchen lighting, audio of crisp rhythmic knife chops on the wooden cutting board and quiet cozy home ambiance, no speech, 35mm film.
 ```
-
----
-
-## Как собрать весь Блок 1 (0:00–0:18) без потери стиля
-1. **Вариант А (максимальный контроль — рекомендуется):** сгенерируйте 6 отдельных клипов по 5 секунд в **Kling AI**, прикрепляя файлы прямо из этой папки (`01_intro_00_18/`), и на монтаже подрежьте каждый ровно до **3 секунд** (итого ровно `0:00–0:18`).
-2. **Вариант Б (для догенерации новых персонажей — пожилых жителей и детей — когда подключите Kling AI MCP / Kling Image 4.0):**
-   - **Промпт на референс пожилых жителей села (бабушка и дедушка):**
-     `16:9 photorealistic live-action Russian cinema character reference sheet on a snowy modern Belgorod-style village street: a warm kind 72-year-old Russian grandfather in a neat dark quilted winter jacket, knit scarf, and dark fur winter hat standing beside a cheerful 68-year-old Russian grandmother in a plum/burgundy modern winter coat and traditional patterned wool shawl over her head, natural smiling weathered faces, ARRI Alexa 35mm, crisp winter daylight, no text.`
-   - **Промпт на референс детей у снеговика + молодой семьи:**
-     `16:9 photorealistic live-action Russian cinema character reference sheet on a snowy modern village street: a joyful Russian young family (mother ~34, father ~36 in modern winter puffer jackets, plus 7-year-old boy and 5-year-old girl in colorful winter snowsuits, knit pom-pom hats and mittens), warm genuine smiles, ARRI Alexa 35mm, crisp winter daylight, no text.`

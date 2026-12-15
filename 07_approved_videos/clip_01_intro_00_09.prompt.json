@@ -1,0 +1,34 @@
+{
+  "clip_id": "clip_01_intro_00_09",
+  "storyboard_slot": "0:00-0:06 (+3s fade-in from black = 9s total)",
+  "status": "approved_draft",
+  "video_file": "07_approved_videos/clip_01_intro_00_09.mp4",
+  "tool": "omni_ref_video",
+  "draft_model": "kling-video-v4_0_flash",
+  "draft_resolution": "720p",
+  "draft_credits_consumed": 54.0,
+  "draft_generation_id": "Af0IthyBcXoVI5ZAU5HwcLjr-BIPz5h4KgvL5Xpu0npN_N7v0p7FvdIqw_3mL1wN6DAsfyAN",
+  "recommended_final_upgrade": {
+    "tool": "omni_ref_video",
+    "model": "kling-video-v4_0",
+    "resolution": "1080p",
+    "note": "Or 4k for broadcast/big screen; reuse the exact prompt and local reference images below."
+  },
+  "parameters": {
+    "duration": "9",
+    "aspect_ratio": "16:9",
+    "imageCount": "1",
+    "prefer_multi_shots": "true",
+    "enable_audio": "true",
+    "keepOriginalSound": "false"
+  },
+  "references": [
+    {
+      "slot": "image_1",
+      "prompt_tag": "图片1",
+      "local_path": "01_intro_00_18/01_01_village_street_start.jpg",
+      "role": "Modern Russian village street architectural, snow, and twilight lighting reference"
+    }
+  ],
+  "prompt": "Live-action Russian New Year cinema film, 16:9, 9 seconds total across two connected shots matching the realistic contemporary Russian village architecture, snow, and warm twilight lighting of 图片1. Shot 1 (0-6s): Starts on pure pitch black at 0s, then performs a slow smooth cinema fade-in over the first 3 seconds (0-3s) gradually revealing the wide establishing view of the quiet snow-covered modern Russian village street from 图片1; from 3-6s the camera glides smoothly forward down the snowy street past modern brick houses with warm glowing windows, warm streetlamps, and white chimney smoke drifting calmly into the frosty sky. Audio for Shot 1: soft calm New Year orchestral music with gentle winter chimes fades in smoothly from 0-3s with no speech; from 3-5.5s a warm, deep, kindly elderly Russian grandfather storyteller voice (like traditional Russian Ded Moroz, rich gentle low baritone, warm unhurried native Russian diction) speaks ONLY this exact Russian sentence verbatim and stops completely: \"В трёх сёлах жизнь шла своим чередом.\" Strict silence from the narrator after \"чередом.\" — zero extra words, zero added syllables. Shot 2 (6-9s): Clean cut to a medium shot in the snowy front yard of a matching modern Russian brick house; two cheerful Russian children (a 7-year-old boy and 6-year-old girl in realistic winter snowsuits, knit pom-pom hats, and mittens) are finishing a snowman — the boy carefully places an orange carrot nose onto the snowman while the girl happily adjusts a striped knitted scarf around its neck; gentle slow push-in camera, rosy winter cheeks, frosty breath. Audio for Shot 2: NO narrator and NO spoken words at all — only light natural children's laughter, crisp crunching snow footsteps, and gentle warm festive music quietly underneath. Authentic 35mm live-action realism, no on-screen text, no subtitles, no watermarks."
+}
