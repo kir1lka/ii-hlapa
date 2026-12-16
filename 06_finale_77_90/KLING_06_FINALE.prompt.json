@@ -1,0 +1,205 @@
+{
+  "block": 6,
+  "status": "storyboard_only_not_rendered",
+  "title": "На память!",
+  "fps": 24,
+  "frames": 312,
+  "total_seconds": 13,
+  "timecode": "HH:MM:SS:FF",
+  "editing_note": "Длительность задана по монтажу. Для смены локации и снятия грима используются склейки, для стоп-кадра и готовой заставки предусмотрен монтаж.",
+  "clips": [
+    {
+      "scene": "6.1",
+      "title": "Весь зал в одном кадре",
+      "segment": "1:21–1:25",
+      "edit_start": "00:01:21:00",
+      "edit_end_exclusive": "00:01:25:00",
+      "duration": "4",
+      "frames": 96,
+      "local_frame_in": 0,
+      "local_frame_out_exclusive": 96,
+      "method": "image_to_video",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "06_finale_77_90/shot_06_01_audience_start.jpg",
+      "tail_image_local": "06_finale_77_90/shot_06_01_audience_end.jpg",
+      "continuity_references": [
+        "05_av_center_62_77/shot_05_05_together_end.jpg",
+        "00_references/locations/ref_loc_av_center_hall.jpg",
+        "04_domino_41_62/shot_04_06_villagers_start.jpg"
+      ],
+      "shot_list": [
+        [
+          "1:21–1:22",
+          "Задержаться на семье и пожилых соседях из предыдущего кадра. Зрители переводят взгляд к камере."
+        ],
+        [
+          "1:22–1:24",
+          "Плавно отъехать. За первым рядом появляются остальные зрители. Никто не меняет место."
+        ],
+        [
+          "1:24–1:25",
+          "Остановить камеру, когда в кадр вошёл весь зал. Дождаться общей улыбки."
+        ]
+      ],
+      "sound": "Голос диктора стихает. Музыка становится тёплой и торжественной.",
+      "transition": "Последний кадр 6.1 повторяется в начале 6.2. На щелчке затвора движение прекращается.",
+      "prompt": "Contemporary Russian village. Live action, 16:9 cinematic New Year film with a natural 35 mm look. Preserve character identities, clothing and architecture from the supplied images. 0.0–1.0 s. Hold the same front row of the village cinema in Dmitrievka. The boy lowers his hand. The family and elderly couple look back towards the screen, very close to the camera axis. 1.0–3.0 s. A smooth central dolly backward, no lens zoom, reveals more rows of smiling villagers behind them. Faces are lit from the screen on the camera side and framed by the timber wall panels and the amber holiday lights. 3.0–4.0 s. Ease to a complete stop on the exact final wide shot. The audience holds a natural smile for a shared photograph. Keep everyone seated and the seating plan fixed. Quiet room tone and a fading chuckle. No shutter inside this shot. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks."
+    },
+    {
+      "scene": "6.2",
+      "title": "Щелчок затвора",
+      "segment": "1:25–1:27",
+      "edit_start": "00:01:25:00",
+      "edit_end_exclusive": "00:01:27:00",
+      "duration": "2",
+      "frames": 48,
+      "local_frame_in": 96,
+      "local_frame_out_exclusive": 144,
+      "method": "freeze_and_frame",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "06_finale_77_90/shot_06_02_snapshot_start.jpg",
+      "tail_image_local": "06_finale_77_90/shot_06_02_snapshot_end.jpg",
+      "continuity_references": [
+        "06_finale_77_90/shot_06_01_audience_end.jpg"
+      ],
+      "shot_list": [
+        [
+          "1:25–1:26",
+          "Зафиксировать последний кадр зала. Плавно уменьшить его, открывая белые края бумаги."
+        ],
+        [
+          "1:26–1:27",
+          "Удержать снимок в центре. Оставить нижнее поле чистым. До смены плана дать короткий звук роликов."
+        ]
+      ],
+      "sound": "Один щелчок затвора. На короткой паузе слышно, как включается принтер.",
+      "transition": "Совместить белый край снимка с кромкой бумаги, выходящей из принтера. Вспышка не нужна.",
+      "prompt": "Editorial hold, no generative interpolation. At 01:25 lock the exact last frame of 6.1 and sync a single shutter click. Maintain ALL faces and seats pixel-for-pixel within the frozen image. Over the first 24 frames, ease out to the supplied instant-print layout, with a white paper border and wider blank lower margin against soft holiday lights. Hold for the next 24 frames. Bring in a soft printer motor sound just before the cut. No flash, new people, text or handwriting."
+    },
+    {
+      "scene": "6.3",
+      "title": "Снимок в руке Деда Мороза",
+      "segment": "1:27–1:30",
+      "edit_start": "00:01:27:00",
+      "edit_end_exclusive": "00:01:30:00",
+      "duration": "3",
+      "frames": 72,
+      "local_frame_in": 144,
+      "local_frame_out_exclusive": 216,
+      "method": "image_to_video",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "06_finale_77_90/shot_06_03_printer_start.jpg",
+      "tail_image_local": "06_finale_77_90/shot_06_03_printer_end.jpg",
+      "continuity_references": [
+        "06_finale_77_90/shot_06_02_snapshot_end.jpg",
+        "06_finale_77_90/shot_06_01_audience_end.jpg",
+        "02_03_cinema_v45_20_44/kf_01_3dedmoroz_projector_hall.jpg"
+      ],
+      "shot_list": [
+        [
+          "1:27–1:28",
+          "Крупно показать, как белая кромка движется из щели принтера. В кадре только один отпечаток."
+        ],
+        [
+          "1:28–1:29",
+          "Появляется весь снимок. Ролики останавливаются, рядом с белой рамкой возникает рука."
+        ],
+        [
+          "1:29–1:30",
+          "Дед Мороз берёт отпечаток за белый край и поднимает его. В конце движения поворачивает снимок к себе."
+        ]
+      ],
+      "sound": "Ровный шорох подачи бумаги, щелчок механизма и шелест бархатного рукава.",
+      "transition": "При подъёме повернуть снимок лицом к герою. Снаружи останется виден оборот с зимними ёлками.",
+      "prompt": "Contemporary Russian village. Live action, 16:9 cinematic New Year film with a natural 35 mm look. Preserve character identities, clothing and architecture from the supplied images. 0.0–1.0 s. The leading white edge of a single small instant photograph protrudes from the black slot of the ivory photo printer on the warm wooden table. Quiet rollers feed the sheet steadily forward. 1.0–2.0 s. The same audience photograph from the previous shot emerges all the way. Only one print. 2.0–3.0 s. A hand entering from the right, with a burgundy velvet sleeve, silver embroidery and fluffy white cuff, grips the outer white paper margin and lifts the photograph gently upward, ready to tuck it into the coat. Keep the faces printed on the paper still. Focus follows the print. As it is lifted, turn the audience side towards him so that the winter fir-tree design printed on the back faces outward at the cut. Paper rustle, soft mechanical stop. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks."
+    },
+    {
+      "scene": "6.4",
+      "title": "Кто прятался под бородами?",
+      "segment": "1:30–1:32",
+      "edit_start": "00:01:30:00",
+      "edit_end_exclusive": "00:01:32:00",
+      "duration": "2",
+      "frames": 48,
+      "local_frame_in": 216,
+      "local_frame_out_exclusive": 264,
+      "method": "cut_on_gesture",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "06_finale_77_90/shot_06_04_reveal_start.jpg",
+      "tail_image_local": "06_finale_77_90/shot_06_04_reveal_end.jpg",
+      "continuity_references": [
+        "02_03_cinema_v45_20_44/kf_01_3dedmoroz_projector_hall.jpg",
+        "00_references/снегурочки и дед мороз/2L4A9759.JPG",
+        "00_references/снегурочки и дед мороз/2L4A9775.JPG",
+        "00_references/снегурочки и дед мороз/2L4A9768.JPG",
+        "06_finale_77_90/shot_06_03_printer_end.jpg"
+      ],
+      "shot_list": [
+        [
+          "1:30–1:31",
+          "Дед Мороз справа опускает фотографию в нагрудный карман. Все трое берутся за шапки и бороды."
+        ],
+        [
+          "1:31–1:32",
+          "На движении меховых опушек склеить два плана. Герои опускают руки, на лицах появляются улыбки."
+        ]
+      ],
+      "sound": "Шорох костюмов. Короткий комический акцент в момент, когда становятся видны лица.",
+      "transition": "Сохранить порядок троих. Руки и опушки на мгновение заслоняют лица и скрывают склейку при снятии грима.",
+      "prompt": "Contemporary Russian village. Live action, 16:9 cinematic New Year film with a natural 35 mm look. Preserve character identities, clothing and architecture from the supplied images. 0.0–1.0 s. In the same room and same eye-level framing as the three costumed Ded Moroz characters, the tallest one on the right puts the small photograph in his chest pocket. All three are still wearing the original burgundy coats, white beards, moustaches and matching red hats. 1.0–2.0 s. Cut on the movement of the raised hands and fur cuffs as the three lift off their theatrical beards, wigs and hats. Land on the supplied unmasked frame with the wavy-haired woman at left, the woman with straight bangs in the middle and the tall short-haired man at right. They keep the coats on. Keep identities and left-to-right order rigidly fixed. Natural cloth rustle and no dialogue. Use an editorial cut behind the costume pieces instead of blending faces. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks."
+    },
+    {
+      "scene": "6.5",
+      "title": "«С Новым годом!»",
+      "segment": "1:32–1:34",
+      "edit_start": "00:01:32:00",
+      "edit_end_exclusive": "00:01:34:00",
+      "duration": "2",
+      "frames": 48,
+      "local_frame_in": 264,
+      "local_frame_out_exclusive": 312,
+      "method": "greeting_and_original_title",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "06_finale_77_90/shot_06_05_greeting_start.jpg",
+      "tail_image_local": "06_finale_77_90/shot_06_05_greeting_end.jpg",
+      "continuity_references": [
+        "06_finale_77_90/shot_06_04_reveal_end.jpg",
+        "06_finale_77_90/shot_06_06_title_card.jpg",
+        "00_references/снегурочки и дед мороз/2L4A9759.JPG",
+        "00_references/снегурочки и дед мороз/2L4A9775.JPG",
+        "00_references/снегурочки и дед мороз/2L4A9768.JPG"
+      ],
+      "shot_list": [
+        [
+          "1:32–1:32,5",
+          "Взгляд в камеру, улыбка и короткое подмигивание. Начинается поздравление."
+        ],
+        [
+          "1:32,5–1:32,9",
+          "Мягко перейти на готовую заставку. Продолжить фразу поверх титра."
+        ],
+        [
+          "1:32,9–1:34",
+          "Держать заставку без движения до конца аккорда. Завершить ролик на отметке 1:34."
+        ]
+      ],
+      "sound": "Все трое вместе говорят «С Новым годом!». Музыка завершается последним аккордом.",
+      "transition": "Для титра взять исходный файл проекта. При 24 кадрах/с отвести 12 кадров на героев, 10 на наплыв и 26 на заставку.",
+      "prompt": "Use the provided trio image for the greeting. For the first 12 frames the two women and the tall man look at the camera with bright playful smiles and a brief wink. They say together in Russian: “С Новым годом!” Carry the greeting across the title. In the edit, dissolve over exactly 10 frames into the supplied original title card, then hold the card completely still for 26 frames. The lettering is baked in. Never regenerate, retype, translate or animate the words. No extra voices, text, frames or logos.",
+      "speech": {
+        "voice": "Три организатора вместе",
+        "text": "С Новым годом!"
+      },
+      "edit_frames": {
+        "greeting": 12,
+        "dissolve": 10,
+        "title_hold": 26
+      }
+    }
+  ]
+}

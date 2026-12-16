@@ -1,0 +1,254 @@
+{
+  "block": 4,
+  "status": "storyboard_only_not_rendered",
+  "title": "Эффект домино",
+  "fps": 24,
+  "frames": 504,
+  "total_seconds": 21,
+  "timecode": "HH:MM:SS:FF",
+  "voiceover": {
+    "language": "ru",
+    "from": 59,
+    "to": 64,
+    "style": "Тёплый голос дедушки из блока 1. Перед последними тремя словами короткая пауза.",
+    "text": "Оказывается, есть новости, ради которых можно отложить даже самые важные дела. Ну, почти все!"
+  },
+  "transition_proposal": {
+    "overlap_frames": 6,
+    "start": "00:00:43:00",
+    "previous_end": "00:00:43:06",
+    "end": "00:01:04:00"
+  },
+  "music": "Общая музыкальная дорожка. Ускорение со скрипа калитки, под голосом диктора приглушить.",
+  "clips": [
+    {
+      "scene": "4.1",
+      "title": "Коза на шаг впереди",
+      "segment": "0:43–0:47",
+      "edit_start": "00:00:43:00",
+      "edit_end_exclusive": "00:00:47:00",
+      "duration": "4",
+      "frames": 96,
+      "tool": "image_to_video",
+      "model_reference": "kling-video-v4_5_preview",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "04_domino_41_62/shot_04_01_goat_start.jpg",
+      "tail_image_local": "04_domino_41_62/shot_04_01_goat_end.jpg",
+      "continuity_references": [
+        "01_intro_00_18/shot_01_05_goat_looks_latch_12_15.jpg",
+        "00_references/locations/ref_loc_village_yard.jpg"
+      ],
+      "shot_list": [
+        [
+          "0:43–0:44",
+          "Нос козы сдвигает засов. Скрип на мгновение перекрывает музыку."
+        ],
+        [
+          "0:44–0:45",
+          "Калитка поддаётся. Хозяйка протягивает руку вслед козе."
+        ],
+        [
+          "0:45–0:47",
+          "Коза выскакивает первой. С улицы видно, как далеко она оторвалась от хозяйки."
+        ]
+      ],
+      "sound": "Скрип засова, короткое блеяние, дробь копыт по снегу. Музыка ускоряется.",
+      "transition": "Совместить нижний левый огонёк карты с бликом на засове. Ритм копыт подхватит стук ножа.",
+      "prompt": "Widescreen 16:9 Russian live-action New Year family comedy, contemporary Belgorod villages. Preserve identities, clothing, architecture, proportions and light from the supplied images. Natural movement, cinematic 35 mm, blue winter snow, warm window light. 0.0–0.9s. Start on the tight profile of the same white goat with two swept-back horns. Its muzzle nudges the dark sliding bolt on the wooden gate. The latch releases with a tiny metallic scrape. 0.9–1.6s. The goat pushes the gate open while the surprised woman in the grey knitted beanie, navy coat and striped scarf reaches after it, still clutching hay. 1.6–4.0s. Cut on the action to the lane outside. Track left at knee height as the goat springs out onto the snow, already several metres ahead. The same woman charges out of the doorway behind it on screen right. End on the exact wide view of the goat stretching into a leap on the left. Natural hoof contact, light snow kicked up, one goat and one woman throughout. Wooden hinge creak, one short bleat and quick hoof beats. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks."
+    },
+    {
+      "scene": "4.2",
+      "title": "Один огурец — и готово",
+      "segment": "0:47–0:50",
+      "edit_start": "00:00:47:00",
+      "edit_end_exclusive": "00:00:50:00",
+      "duration": "3",
+      "frames": 72,
+      "tool": "image_to_video",
+      "model_reference": "kling-video-v4_5_preview",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "04_domino_41_62/shot_04_02_olivier_start.jpg",
+      "tail_image_local": "04_domino_41_62/shot_04_02_olivier_end.jpg",
+      "continuity_references": [
+        "01_intro_00_18/shot_01_06_kitchen_slicing_15_18.jpg",
+        "02_03_cinema_v45_20_44/start_block1_last_frame.jpg",
+        "00_references/locations/ref_loc_russian_kitchen.jpg"
+      ],
+      "shot_list": [
+        [
+          "0:47–0:48",
+          "Стук ножа звучит на склейке. Последний кружок единственного огурца опускается в салат."
+        ],
+        [
+          "0:48–0:49",
+          "Мужчина замечает свет экрана. На мгновение замирает, затем берётся за крышку."
+        ],
+        [
+          "0:49–0:50",
+          "Прижимает крышку к миске, подхватывает телефон и уходит. Фокус остаётся на салате."
+        ]
+      ],
+      "sound": "Один отчётливый стук ножа о доску. Тихий щелчок крышки.",
+      "transition": "После щелчка крышки перейти к руке продавщицы, которая берётся за табличку.",
+      "prompt": "Widescreen 16:9 Russian live-action New Year family comedy, contemporary Belgorod villages. Preserve identities, clothing, architecture, proportions and light from the supplied images. Natural movement, cinematic 35 mm, blue winter snow, warm window light. 0.0–0.8s. A single crisp chopping-board tap bridges the cut. In the exact warm kitchen the same man in the red and navy plaid shirt solemnly lets the last cucumber round fall onto the Olivier salad. The knife stays flat on the board. 0.8–1.3s. His eyes jump to the lit phone beside the bowl. 1.3–2.2s. He presses a transparent fitted lid over the clear salad bowl with a soft click. 2.2–3.0s. He grabs his phone and strides away to the left. The camera pushes in and racks focus to the covered bowl. End on the supplied final framing with warm fairy lights against the snowy window. Keep all props fixed except those he handles. Only one cucumber was sliced. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks."
+    },
+    {
+      "scene": "4.3",
+      "title": "«Скоро вернусь»",
+      "segment": "0:50–0:53",
+      "edit_start": "00:00:50:00",
+      "edit_end_exclusive": "00:00:53:00",
+      "duration": "3",
+      "frames": 72,
+      "tool": "image_to_video",
+      "model_reference": "kling-video-v4_5_preview",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "04_domino_41_62/shot_04_03_shop_start.jpg",
+      "tail_image_local": "04_domino_41_62/shot_04_03_shop_end.jpg",
+      "continuity_references": [
+        "01_intro_00_18/shot_01_04_shop_checkout_09_12.jpg",
+        "00_references/село дмитриевка/магазин/IMG_20261215_154530.jpg",
+        "00_references/село дмитриевка/магазин/IMG_20261215_154533.jpg",
+        "00_references/locations/ref_loc_village_shop.jpg"
+      ],
+      "shot_list": [
+        [
+          "0:50–0:51",
+          "Продавщица берёт табличку за край и переворачивает одним движением."
+        ],
+        [
+          "0:51–0:52",
+          "Она тянет за собой дверь и отпускает ручку. Над входом звенит колокольчик."
+        ],
+        [
+          "0:52–0:53",
+          "Продавщица уходит влево. Справа остаётся табличка «СКОРО ВЕРНУСЬ»."
+        ]
+      ],
+      "sound": "Один звон колокольчика над дверью. Из следующей сцены доносится смех.",
+      "transition": "От неподвижной таблички перейти к руке воспитательницы. Дать колокольчику прозвучать ещё немного поверх смеха.",
+      "prompt": "Widescreen 16:9 Russian live-action New Year family comedy, contemporary Belgorod villages. Preserve identities, clothing, architecture, proportions and light from the supplied images. Natural movement, cinematic 35 mm, blue winter snow, warm window light. 0.0–1.0s. Hold the outside view of the Dmitrievka shop door. The shopkeeper with her hair in a bun, beige turtleneck, burgundy apron and open dark coat turns the hanging plaque once by its edge. The first face says exactly \"ОТКРЫТО\" in green. The reverse says \"СКОРО\" on line one and \"ВЕРНУСЬ\" on line two in red Cyrillic. 1.0–2.0s. She lets the door settle shut behind her. The brass bell rings once. 2.0–3.0s. She hurries off left, leaving the reversed plaque legible on screen right. Lock the camera, the glass reflections and the lettering to the physical sign. Do not animate the letters. No extra signage. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks."
+    },
+    {
+      "scene": "4.4",
+      "title": "Ушки остаются",
+      "segment": "0:53–0:56",
+      "edit_start": "00:00:53:00",
+      "edit_end_exclusive": "00:00:56:00",
+      "duration": "3",
+      "frames": 72,
+      "tool": "image_to_video",
+      "model_reference": "kling-video-v4_5_preview",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "04_domino_41_62/shot_04_04_bunny_start.jpg",
+      "tail_image_local": "04_domino_41_62/shot_04_04_bunny_end.jpg",
+      "continuity_references": [
+        "01_intro_00_18/shot_01_02_kindergarten_03_06.jpg",
+        "00_references/locations/ref_loc_kindergarten_hall.jpg"
+      ],
+      "shot_list": [
+        [
+          "0:53–0:54",
+          "Воспитательница сообщает об открытии и указывает на выход. Дети радостно смеются."
+        ],
+        [
+          "0:54–0:55",
+          "Склейка по движению рук. Родители натягивают куртки, застёгивают молнии."
+        ],
+        [
+          "0:55–0:56",
+          "Камера опускается к лицу мальчика. Он смотрит на маму и смеётся. Ушки по-прежнему на месте."
+        ]
+      ],
+      "sound": "Детский смех и шорох курток. Слышно, как застёгивают молнию.",
+      "transition": "Белые ушки остаются целиком в кадре. На улыбке мальчика перейти к участковому в меховой ушанке.",
+      "prompt": "Widescreen 16:9 Russian live-action New Year family comedy, contemporary Belgorod villages. Preserve identities, clothing, architecture, proportions and light from the supplied images. Natural movement, cinematic 35 mm, blue winter snow, warm window light. 0.0–0.8s. In the same Russian kindergarten music room, the teacher in cream gestures invitingly towards the exit and the children react with excited laughter. The same little boy in a grey bunny costume turns to the adult holding his yellow winter jacket. 0.8–1.9s. Cut on the mother's hand lifting the jacket to a later moment as she fastens it. Parents help the other children dress in the background. 1.9–3.0s. Move in at the boy's eye level as he proudly keeps both white and pink plush bunny ears on top of his winter hat, smiling with delight. Match the exact last frame. Keep the two bunny ears fully visible. Natural giggles, coat rustle and a single zipper sound. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks."
+    },
+    {
+      "scene": "4.5",
+      "title": "Участковый меняет маршрут",
+      "segment": "0:56–0:59",
+      "edit_start": "00:00:56:00",
+      "edit_end_exclusive": "00:00:59:00",
+      "duration": "3",
+      "frames": 72,
+      "tool": "image_to_video",
+      "model_reference": "kling-video-v4_5_preview",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "04_domino_41_62/shot_04_05_officer_start.jpg",
+      "tail_image_local": "04_domino_41_62/shot_04_05_officer_end.jpg",
+      "continuity_references": [
+        "01_intro_00_18/shot_01_03_policeman_walk_06_09.jpg",
+        "02_secret_op_18_33/ui_max_screen_02_read20.jpg",
+        "00_references/село Стрелецкое/IMG_20261215_155000.jpg"
+      ],
+      "shot_list": [
+        [
+          "0:56–0:57",
+          "На звуке уведомления участковый останавливается. Телефон уже в левой руке, на экране приглашение."
+        ],
+        [
+          "0:57–0:58",
+          "Дочитывает сообщение из общего чата, поднимает взгляд и улыбается."
+        ],
+        [
+          "0:58–0:59",
+          "Убирает телефон в карман, разворачивает плечи и решительно шагает вправо."
+        ]
+      ],
+      "sound": "Знакомый сигнал MAX. После короткой паузы шаги по снегу ускоряются.",
+      "transition": "Склеить первый шаг в новом направлении с шагом семьи за калитку. Сохранить хруст снега поверх склейки.",
+      "prompt": "Widescreen 16:9 Russian live-action New Year family comedy, contemporary Belgorod villages. Preserve identities, clothing, architecture, proportions and light from the supplied images. Natural movement, cinematic 35 mm, blue winter snow, warm window light. 0.0–1.0s. The familiar MAX notification is heard on the cut. The same officer in the dark navy winter uniform and black fur ushanka has just stopped on the snow. He holds the single phone in his left hand with the screen facing him. 1.0–1.9s. He finishes reading, looks up towards screen right and breaks into a genuine, warm smile. 1.9–3.0s. He pockets the phone, pivots through his shoulders and hips and sets off briskly towards screen right. Pan slightly with his first long step and land on the final profile. Keep the snowy pines, brick houses, street lamps and elderly couple behind him stable. One notification, a brief hush, then faster boots crunching on snow. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks."
+    },
+    {
+      "scene": "4.6",
+      "title": "К клубу всем селом",
+      "segment": "0:59–1:04",
+      "edit_start": "00:00:59:00",
+      "edit_end_exclusive": "00:01:04:00",
+      "duration": "5",
+      "frames": 120,
+      "tool": "omni_ref_video",
+      "model_reference": "kling-video-v4_5_preview",
+      "resolution": "1080p",
+      "aspect_ratio": "16:9",
+      "first_image_local": "04_domino_41_62/shot_04_06_villagers_start.jpg",
+      "tail_image_local": "04_domino_41_62/shot_04_06_villagers_end.jpg",
+      "continuity_references": [
+        "01_intro_00_18/shot_01_01_village_00_03.jpg",
+        "00_references/село Стрелецкое/IMG_20261215_155000.jpg",
+        "00_references/село Алексеевка/VID_20261215_155104.mp4",
+        "00_references/село Стрелецкое/дк/IMG_20261215_154906.jpg",
+        "00_references/село дмитриевка/дк/IMG_20261215_154501.jpg"
+      ],
+      "shot_list": [
+        [
+          "0:59–1:01",
+          "Улица. Родители с ребёнком выходят за ворота. Соседи машут в ответ и догоняют их."
+        ],
+        [
+          "1:01–1:02",
+          "Алексеевка. Люди проходят по снегу мимо ели к бордовому козырьку."
+        ],
+        [
+          "1:02–1:03",
+          "Стрелецкое. Ещё одна семья пересекает двор перед светлым зданием с красной крышей."
+        ],
+        [
+          "1:03–1:04",
+          "Дмитриевка. Снова видим семью, теперь со спины. На «почти все» они доходят до ступеней."
+        ]
+      ],
+      "sound": "Шаги и голоса соседей стихают. Диктор делает паузу перед «Ну, почти все!»",
+      "transition": "Оставить вход в центре кадра. В блоке 5 подойти ближе по той же оси и открыть двери перед семьёй.",
+      "prompt": "Widescreen 16:9 Russian live-action New Year family comedy, contemporary Belgorod villages. Preserve identities, clothing, architecture, proportions and light from the supplied images. Natural movement, cinematic 35 mm, blue winter snow, warm window light. Four separate full-screen shots with clean cuts. 0.0–2.0s. From the first image, the woman in a red coat waves to the approaching elderly couple as the child in a yellow snowsuit takes her hand. The father in dark teal comes through the open gate. Everyone starts walking together. 2.0–3.0s. Cut to the real Alekseyevka location, the ochre two-storey building with the burgundy canopy on the left and a snowy fir on the right. Villagers approach. 3.0–4.0s. Straight cut to the real Streletskoye club, a low pale building with a red gable roof, where another family crosses the snowy yard. 4.0–5.0s. Straight cut behind the original family and elderly couple as they approach the steps of the exact lit Dmitrievka club with cream facade, central triangular pediment and ramp at left. Match the final frame with the white glass doors still CLOSED. No architectural morphs or split screen. Footsteps, falling snow and soft laughter leave space for the separate narrator track. Diegetic sound only. No added speech, music, subtitles, logos, overlays or watermarks.",
+      "narration": "Оказывается, есть новости, ради которых можно отложить даже самые важные дела. Ну, почти все!",
+      "edit_note": "Four shots with straight cuts at +2s, +3s, +4s. First and last images are montage boundaries. Use the actual Alekseyevka source at 00:30.15 and Streletskoye IMG_20261215_154906.jpg for the middle inserts."
+    }
+  ]
+}

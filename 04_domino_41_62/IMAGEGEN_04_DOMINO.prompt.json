@@ -1,0 +1,131 @@
+{
+  "block": 4,
+  "title": "Эффект домино",
+  "tool": "OpenAI ImageGen",
+  "mode": "built-in",
+  "note": "Paths are relative to the repository root. For a generated image used as input, the JPEG path denotes its original PNG before Full HD export. Exact PNGs are also included under originals/ in the delivery archive.",
+  "export": {
+    "width": 1920,
+    "height": 1080,
+    "format": "JPEG",
+    "quality": 96
+  },
+  "images": [
+    {
+      "scene": "4.1",
+      "position": "start",
+      "output": "04_domino_41_62/shot_04_01_goat_start.jpg",
+      "references": [
+        "01_intro_00_18/shot_01_05_goat_looks_latch_12_15.jpg",
+        "00_references/locations/ref_loc_village_yard.jpg"
+      ],
+      "prompt": "Use case: identity-preserve. A single borderless 16:9 horizontal live-action still, target 1920x1080, the next beat in the same contemporary Russian New Year comedy. Image 1 is the exact animal, woman, wardrobe and environment. Image 2 is the empty yard for the gate geometry only. Now put the camera close to the wooden gate at the height of the latch, a dynamic medium close-up looking across the fence from inside the yard. The SAME white goat with two tan swept-back horns, fine white beard, has walked up to the gate. In crisp left profile its muzzle is just nudging the dark horizontal metal slide bolt with the tip of its nose. Show the real hardware clearly on the left third of the frame on the closed weathered diagonal-braced wooden gate, the contact of nose to bolt is the storytelling focus. The goat's head fills the center, body recedes to right. In the midground on the far right, slightly softer but clearly visible, the same young woman in grey knit cap, navy winter puffer, green & beige striped scarf and grey mittens still holding a wisp of hay, just looking up, surprised. Natural soft winter daylight, snow, dark green corrugated fence, brick shed beyond. Russian cinema ARRI Alexa 35mm, real fur, natural expressions, a wry quiet moment, understated rich color. No phone. One goat, one woman. No text, montage, borders or graphics."
+    },
+    {
+      "scene": "4.1",
+      "position": "end",
+      "output": "04_domino_41_62/shot_04_01_goat_end.jpg",
+      "references": [
+        "04_domino_41_62/shot_04_01_goat_start.jpg",
+        "01_intro_00_18/shot_01_05_goat_looks_latch_12_15.jpg"
+      ],
+      "prompt": "Use case: identity-preserve. ONE horizontal 16:9 full bleed live-action Russian New Year comedy film still, 1920x1080. The closing shot FOUR SECONDS LATER after image 1. Image 1: match the exact white goat, tan horns curving back, grey knit beanie, woman's face, blue puffer, same green and cream striped scarf, mittens and same soft cold daylight. Image 2: use for wooden gate, green metal fence and red brick yard continuity. Change blocking completely. Wide low tracking shot from the snowy lane OUTSIDE the yard now looking diagonally back at the open gate. The one goat has escaped, already several metres ahead, full body in sharp left-facing profile mid-leap in the LOWER LEFT foreground bounding energetically towards the left edge, snow powder kicking off its four hooves, with space to run into. In midground RIGHT the same young woman just dashes through the clearly WIDE OPEN wooden garden gate after her goat with a startled amused expression looking directly at it, one boot up and a few wisps of hay in one mitten. A big visible gap in the snow separates them. Green corrugated metal fence across the middle distance, wooden gate door swung fully aside, red brick outbuilding and snow-laden roofs behind. Show both full figures. Real animal biomechanics, expressive human comic timing, beautiful authentic winter air and snow detail, ARRI Alexa 35mm, strong visual storytelling, gentle film color, clean natural cold light with warm yellow windows. No other people or animals. No text, graphics, captions, borders or collage."
+    },
+    {
+      "scene": "4.2",
+      "position": "start",
+      "output": "04_domino_41_62/shot_04_02_olivier_start.jpg",
+      "references": [
+        "04_domino_41_62/shot_04_02_olivier_end.jpg",
+        "01_intro_00_18/shot_01_06_kitchen_slicing_15_18.jpg"
+      ],
+      "prompt": "Single widescreen 16:9 photorealistic movie still, shoot a moment three seconds EARLIER. Reference 1 is the exact set and final composition, reference 2 is the man’s face. Move the camera a little higher to see his face and the table. The SAME man in navy and red plaid shirt is standing close at the table, his face clearly in frame on the left looking down with comically solemn care at a SINGLE green cucumber round he holds between finger and thumb just above the OPEN bowl of Olivier salad in the foreground on the right, about to drop it in. Remove the lid from the bowl and put it on the table off to one side. A smartphone face up on the table just left of the bowl glows softly with a notification, no readable text. The wooden board, jar of peas, tangerines, kitchen utensils and fairy-lit snowy window stay in the same places as image 1. Capture the warmth and realism of a 35mm Russian New Year comedy, natural hands, soft cool twilight outside. No overlay or collage."
+    },
+    {
+      "scene": "4.2",
+      "position": "end",
+      "output": "04_domino_41_62/shot_04_02_olivier_end.jpg",
+      "references": [
+        "01_intro_00_18/shot_01_06_kitchen_slicing_15_18.jpg"
+      ],
+      "prompt": "One photorealistic horizontal cinematic still 16:9, 1920x1080. Match the kitchen, man, costume, props, warm and cool lighting of this reference precisely. The same moment three seconds later. New camera: low and much closer on the salad so the kitchen table is the star. In the center-right foreground in crisp sharp focus is this exact round clear glass bowl full of colourful Olivier salad with peas and diced ham. VERY IMPORTANT: a flat, clearly visible transparent fitted plastic lid with a thin pale blue rim has just been snapped onto the top of this glass bowl. A single green cucumber slice sits on top of the salad UNDER this transparent lid. The cucumber on the board is gone, a few little cucumber pieces on the board remain, a kitchen knife rests flat. Jar of peas beside the bowl, tangerines on far right, cool snow behind the window with white paper snowflakes, fairy lights glow. In the softer midground on the LEFT edge the same man in the open navy and red plaid shirt is ALREADY WALKING AWAY from the table towards frame left, seen from behind in three-quarter rear view taking his black smartphone with him in one hand. He is nearly out of the picture. The visual punchline is the abandoned covered salad, nobody near the bowl. Realistic ARRI Alexa Russian live-action New Year movie, rich natural textures and warm bokeh. No text or border. One single photograph."
+    },
+    {
+      "scene": "4.3",
+      "position": "start",
+      "output": "04_domino_41_62/shot_04_03_shop_start.jpg",
+      "references": [
+        "01_intro_00_18/shot_01_04_shop_checkout_09_12.jpg",
+        "00_references/село дмитриевка/магазин/IMG_20261215_154530.jpg"
+      ],
+      "prompt": "Generate ONE live-action film still, full bleed 16:9 horizontal landscape 1920 × 1080. The very next beat in a Russian New Year village comedy. Image 1 is the exact face and costume reference for the smiling grocery shopkeeper on the right, with light brown hair loosely tied in a low bun, a burgundy apron over a ribbed beige turtleneck. Image 2 is the real Dmitrievka minimarket exterior. Move the camera much closer to that entrance, outdoors on the porch looking straight toward the shop from just outside the white-framed glass door between gray metal shutters. Use just a sliver of pale yellow siding, deep burgundy accents, a small brass doorbell above and snow. Eye-level medium close shot. The left half of this intimate composition shows the shopkeeper waist-up in three-quarter profile, just stepping out from the warm shop onto the covered porch next to her glass door. Her navy quilted coat is open so the burgundy apron and beige turtleneck are clearly seen. Her eyes are on the little hanging two-sided sign on the outdoor side of the door at chest height on the right. One hand is reaching towards the lower corner, about to flip it. The off-white rigid rectangular sign is hanging by a thin cord, quite prominent in frame and facing us squarely. The sign clearly reads exactly ONE word in dark green bold upright plain Cyrillic lettering, “ОТКРЫТО”. Behind the glass a muted out-of-focus glimpse of the actual grocery store in image 1, cool blue walls, full shelves, silver New Year tinsel. Realistic faint snowy reflections, contrasting cold winter blue daylight and cozy practical warm lights. Gentle, authentic, candid fleeting smile. Natural skin, lifelike hands, 35mm ARRI Alexa film color and depth. Keep the face and sign within the central 75 percent of the frame. The large store name above is outside the crop. No other people, no readable words except ОТКРЫТО, no extra signs, no labels, no captions or frames. One single photographic scene."
+    },
+    {
+      "scene": "4.3",
+      "position": "end",
+      "output": "04_domino_41_62/shot_04_03_shop_end.jpg",
+      "references": [
+        "04_domino_41_62/shot_04_03_shop_start.jpg"
+      ],
+      "prompt": "Edit the reference movie still to the ending moment three seconds later. Single full-bleed photorealistic 16:9 horizontal landscape 1920 × 1080 cinematic frame, exactly the same camera axis looking at the store from outside the shop. The shopkeeper has flipped the sign, released it, closed the glass door behind her and is happily hurrying off toward the snowy street on the LEFT. Emphasize the little rectangular sign at chest level in the right half of the frame on the closed door. Show the OTHER face of that same off-white sign, with the exact two Russian words in bold dark red Cyrillic block letters, two centered lines, reading precisely “СКОРО” on the first line and “ВЕРНУСЬ” on the second line. Correct spelling is critical. Retain the same sign size and position, hanging on the thin cord from the same brass hook. No hands near the sign. Seen on the far LEFT of frame, same shopkeeper in left-facing profile well outside the store on the porch, head turned to the left towards the street, smiling eagerly in mid-stride and almost leaving the picture with her bun and navy quilted jacket visible. Her hands are down at waist level, her attention is now entirely offscreen left. Retain the exact face, hair, coat, apron, turtleneck, snowy reflections, shop interior, gray shutters, yellow siding and white-framed door design from the attached still. Gentle crisp focus on sign, departing woman in very slight motion softness, rich natural lighting. 35 mm ARRI Alexa feel. Only this one sign, no other readable lettering or captions, no other people, no overlays or borders."
+    },
+    {
+      "scene": "4.4",
+      "position": "start",
+      "output": "04_domino_41_62/shot_04_04_bunny_start.jpg",
+      "references": [
+        "01_intro_00_18/shot_01_02_kindergarten_03_06.jpg"
+      ],
+      "prompt": "Create one new still from the same contemporary Russian New Year live-action family comedy as the reference photograph. Full-bleed natural 16:9 horizontal widescreen 1920×1080, a single movie frame. Keep the exact same cheerful young teacher with light brown wavy hair, cream blouse and dark high-waisted skirt, same 4-5 year old preschoolers in snowflake and bunny costumes, same cream kindergarten music room, golden lights and red ornaments, paper snowflakes, wooden floor and little wooden chairs as the reference. This is a new moment, not a circle dance. Camera at the children's eye level by the open door between the music hall and the adjacent kindergarten coat room. Candid medium-wide shot showing people up close. The hall and Christmas tree glow in the background on the left. A pale wood bench and a couple of hooks with brightly colored puffer jackets are in the foreground on the right by that doorway. In the middle distance at left, the smiling teacher is leaning down toward the children, joyfully telling them the news with a small open-hand gesture pointing toward the exit. In the foreground near center, the main little boy with a light brown fringe in a grey and white plush rabbit vest over white long sleeves and a headband with tall soft white bunny ears with pale pink centers is turning his head sideways, looking up at the teacher with joyful surprise, both his eyes readable. His ears are clearly separated from the background. Two girls in the reference white snowflake dresses listen delightedly beside him. At right, his mother in a dark green winter coat and a taupe knit scarf is crouching by the bench ready to help him into a small mustard yellow puffer coat, a matching muted blue knit winter hat on the bench. Another parent in the background. Everyone engaged in the moment, no posing. Keep the central faces and ears away from all frame edges. Warm winter daylight from left, honeyed practical lights, subtle 35 mm ARRI Alexa film look, authentic detail, believable natural gestures and anatomy, genuine excitement. No text, captions, logos, borders, panels or decorative overlays. A single photorealistic frame."
+    },
+    {
+      "scene": "4.4",
+      "position": "end",
+      "output": "04_domino_41_62/shot_04_04_bunny_end.jpg",
+      "references": [
+        "04_domino_41_62/shot_04_04_bunny_start.jpg"
+      ],
+      "prompt": "Edit the reference movie still to the punchline just after a fast cut. A single photorealistic 16:9 horizontal landscape 1920 × 1080 cinematic frame, full bleed. Same scene and cast, now a little later in the action in this exact same Russian kindergarten near the open wooden door. Move the camera closer at child's eye level. Emphasize the boy front and center in a charming, joyful waist-up medium close shot. The EXACT same little boy now wears the mustard yellow puffer coat zipped up to the collar and the exact blue knitted winter beanie from the bench with a small matching pom-pom. He has proudly put the SAME two soft, tall plush white and pink bunny ears OVER his blue hat. The fluffy white headband goes OUTSIDE, over the blue wool. Both tall ears remain completely visible with breathing room at the top. His grin is irrepressible, his cheeks dimpled, looking a little to our right toward his mother. His mother is still crouched at frame right in her dark green winter coat and taupe scarf, reaching to fasten the very top of his coat and laughing with him. The blue hat is no longer on the bench. In the softened background to the left the same teacher in her cream shirt with wavy hair and the other parent now help the two snowflake girls into their pink and blue puffer coats and knit hats, little bits of their white dresses still seen below. Coats no longer on the hooks. Keep the Christmas tree and warm lights, windows and hanging snowflakes at rear left, wooden door and the bench at right. Candid, natural gestures, exact facial resemblance, authentic clothing, true-to-life soft winter daylight and warm film color, selective focus on his face and ears, 35mm ARRI Alexa film. No other bunny ears, no duplicated hats, no words, borders, captions, logos, or panels."
+    },
+    {
+      "scene": "4.5",
+      "position": "start",
+      "output": "04_domino_41_62/shot_04_05_officer_start.jpg",
+      "references": [
+        "01_intro_00_18/shot_01_03_policeman_walk_06_09.jpg",
+        "01_intro_00_18/shot_01_01_village_00_03.jpg"
+      ],
+      "prompt": "Use case: identity-preserve. Create ONE full-bleed photorealistic widescreen 16:9 Russian New Year live-action film still, 1920 × 1080. The FIRST photo locks the character and the location. The SECOND photo supplies the softly blue late winter daylight, golden window light and warm streetlamps. Continue the first shot later that afternoon, at the beginning of blue hour. The very same friendly village policeman of about 40, identical slightly stubbled round face and rosy cheeks, black-blue fur ushanka with the same small badge, navy padded jacket with subtle red piping and the same patches, has stopped his walk toward the camera. Medium three-quarter shot, eye level, waist to mid-thigh, hat fully visible, placed just left of center. Facing nearly toward camera he drops his chin to read a message on a single dark smartphone held vertically in his bare left hand at mid chest (on the viewer's right), the back of the phone faces us. His other hand is relaxed by his side. He looks intently down at the phone, curious but not yet smiling. Preserve the same snow-dusted pines on the left, tyre tracks receding into the distance, brick houses, green fence and telegraph poles on the right, and the same elderly couple walking together far behind. Natural blue snow and subtle amber streetlight contrasting with warm human skin, delicate snow flurries, restrained photochemical grain, ARRI Alexa with 35mm lens, beautiful layered depth, believable candid performance and hands. Clean photographic frame, no captions or added writing, no visible phone UI, no logo overlay, no watermark, no frame, no split screen, no black bars."
+    },
+    {
+      "scene": "4.5",
+      "position": "end",
+      "output": "04_domino_41_62/shot_04_05_officer_end.jpg",
+      "references": [
+        "04_domino_41_62/shot_04_05_officer_start.jpg",
+        "01_intro_00_18/shot_01_03_policeman_walk_06_09.jpg"
+      ],
+      "prompt": "Use case: identity-preserve. ONE full-bleed photorealistic 16:9 Russian live-action film still, 1920 × 1080. The FIRST photo is the exact starting frame to continue two seconds later, lock its setting, light and people. The SECOND photo supplies the SAME policeman's smiling face for identity only. At the end of this shot the policeman has changed direction and is taking his first brisk stride across the snowy road to SCREEN RIGHT. He was facing the camera, now he has pivoted toward the right edge of the frame, torso in near profile, a lively forward lean, stride readable in the pose, same naturally rosy face now lit by a broad spontaneous joyful smile. His gaze is lifted, looking where he is heading to screen right rather than at us. He has just tucked the phone into his own LEFT jacket pocket on the far side of his body; phone now out of sight, his near RIGHT arm swinging naturally in step. Same dark blue fur ushanka and small badge, same navy padded coat with red piping and same patches and black belt. Eye-level 35mm medium-wide shot tracking slightly to the right, framed to the knees with moving room in front of his face, head and hat well within frame. Preserve the very same softly defocused distant elderly pair a little closer, same left snowy pines, right brick houses and green gate, road, amber streetlights, warm lit windows, soft blue hour and snow flurries. Keep the same authentic quality of light, anatomy and cinematic color as reference 1. No text overlays, subtitles, writing, borders, black bars, collage, duplicates or watermarks."
+    },
+    {
+      "scene": "4.6",
+      "position": "start",
+      "output": "04_domino_41_62/shot_04_06_villagers_start.jpg",
+      "references": [
+        "01_intro_00_18/shot_01_01_village_00_03.jpg",
+        "01_intro_00_18/shot_01_03_policeman_walk_06_09.jpg"
+      ],
+      "prompt": "Use case: photorealistic-natural. ONE full-bleed 16:9 wide cinema still at 1920 × 1080 from a Russian live-action New Year family comedy. FIRST reference is the exact real-world setting, winter light and photographic look to preserve. SECOND reference supplies only the elderly couple in its distant background as neighbors, leave out the policeman. Move the camera much closer to the dark green pedestrian gate among the brick posts at the right of the first image, looking back along the same snowy village road. Eye-level 35mm medium wide candid shot of a joyful meeting in motion. On the right, a small family is coming OUT of the open gate and stepping toward frame left. Distinct friendly 34-year-old mother in a cranberry-red knee-length quilted coat with an ivory knitted beanie is smiling toward her elderly neighbors and raising one mitten in a clearly readable greeting. Beside her a 6-year-old child in a mustard-yellow snowsuit with a teal pom-pom hat heads eagerly into the snow. The father in a dark teal puffer jacket and navy knit cap is half a step behind in the gate. On the left approaching from a little farther away on the same road, delighted elderly neighbors return the greeting, a man in a charcoal coat and fur hat and woman in a grey taupe winter coat and patterned wool shawl. Allow clear separation between all five silhouettes and authentic unposed motion. Everyone looks at one another, no one at camera. Snow-dusted pines on the left, same houses and fences, soft early blue hour, very warm glowing amber windows and delicate garlands, a streetlamp on the winter road, a few fine snowflakes. Distinctive natural faces and anatomically believable hands, warm skin against blue snow, subtle film grain, ARRI Alexa, luminous but true photographic lighting. Single image, no extra people, no text, no cars, no watermark, no poster effects, no borders, no bars."
+    },
+    {
+      "scene": "4.6",
+      "position": "end",
+      "output": "04_domino_41_62/shot_04_06_villagers_end.jpg",
+      "references": [
+        "00_references/село дмитриевка/дк/IMG_20261215_154501.jpg",
+        "04_domino_41_62/shot_04_06_villagers_start.jpg"
+      ],
+      "prompt": "Use case: compositing. Create ONE full-bleed 16:9 wide cinema still at 1920 × 1080 from a realistic Russian New Year family comedy. The FIRST reference is the exact real location to preserve, the village House of Culture in Dmitrievka. The SECOND supplies the exact five people, their winter clothes and the color palette. Use the first photograph as the underlying shot: keep the actual small one-story cream stucco building, exact architecture, symmetrical frontal perspective, central triangular pediment with dark red edging and the two small side gables, ochre linear trim, snow-covered roof, white-framed tall windows and glass entry vestibule, pair of CLOSED white glazed entrance doors with two small yellow dots, little flag left of entry, concrete steps, iron ramp railing to the left only, and trees and snowbanks. No changes to the shapes or proportions. Now early blue hour. The building is inviting, richly warm amber light glows through the windows and door panes and falls onto the snow-covered steps. A single subtle strand of tiny warm New Year lights follows the central gable, very light snow drifts in blue air. Show the five neighbors from the second image walking AWAY from the camera toward these still-closed entrance doors, seen from behind. In the lower middle of the frame the parents ascend the first steps holding their eager child's hands. On the child's left: mother in cranberry red quilted belted coat and cream knit hat. Between them: young child in mustard-yellow snowsuit with teal pom-pom hat. On the right: father in dark teal down jacket and navy beanie. To the left, half a pace behind, the elderly couple in charcoal coat and fur hat and taupe coat with floral wool headscarf walk arm in arm. Distinct candid natural mid-step poses, staggered rather than lined up. Keep the doors visible as the focal point just above the group. A welcoming cinematic wide shot shot on ARRI Alexa with 35mm lens, delicate film grain, contrast of golden light and blue snow, grounded human scale and footprints. Real photography. No legible writing, no titles, no cars, no borders or letterboxing, no stickers or watermark overlays, no open doors, no new buildings."
+    }
+  ]
+}

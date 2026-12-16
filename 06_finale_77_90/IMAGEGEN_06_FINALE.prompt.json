@@ -1,0 +1,128 @@
+{
+  "block": 6,
+  "title": "На память!",
+  "tool": "OpenAI ImageGen",
+  "mode": "built-in",
+  "note": "Paths are relative to the repository root. Where a reference is another frame from these blocks, it was supplied as the PNG before Full HD export. archive_original gives its path in the ZIP.",
+  "export": {
+    "width": 1920,
+    "height": 1080,
+    "format": "JPEG"
+  },
+  "images": [
+    {
+      "scene": "6.1",
+      "position": "start",
+      "output": "06_finale_77_90/shot_06_01_audience_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "05_av_center_62_77/shot_05_05_together_end.jpg"
+      ],
+      "prompt": "One new wide 16:9 horizontal live-action photograph 1920x1080 of the same villagers a second later. CAMERA CUTS to dead center right in front of this front row, several steps farther away, a level squarely frontal view straight into the whole audience from the stage. Reveal nine people across the front row, five rising tiers of other spectators behind. Preserve the EXACT five foreground people and their sweaters, now seated together in the MIDDLE of the front row from left to right: father in dark teal half zip, little boy in mustard knit with hand now resting in lap, mother in cranberry red, grandmother in floral cream shawl, grandfather in charcoal jacket. Everybody is looking just above camera with happy relaxed smiles. Screen is OFF CAMERA in front of them. At the back of the small cosy village theater, a tall decorated New Year fir sparkles in EACH rear corner. Warm fairy lights along alternating vertical oak slats and dark charcoal acoustic walls, dark blue seat upholstery, gentle cool and golden projection glow washing over natural faces. Well-composed joyful group photo, authentic Russian neighbors of all ages. Crisp 35mm film quality. No titles or borders, no second screen, no signs, no collage.",
+      "archive_original": "06_finale_77_90/originals/shot_06_01_audience_start.png"
+    },
+    {
+      "scene": "6.1",
+      "position": "end",
+      "output": "06_finale_77_90/shot_06_01_audience_end.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "06_finale_77_90/shot_06_01_audience_start.jpg"
+      ],
+      "prompt": "Create one 16:9 horizontal live-action photograph 1920x1080 by moving camera DIRECTLY BACKWARD across the stage to a substantially wider, complete audience group picture of the SAME people in this exact theater on the same axis. Pull back 40 percent to include both oak and charcoal acoustic sidewalls, two dark carpeted side aisles, warm garlands, two sparkling lit New Year fir trees at the rear corners, and a little front floor. Keep the same rows, same seats, exact same five central front row faces and clothing from left to right: father dark teal, boy mustard yellow, mother cranberry red, grandmother in floral shawl, grandfather charcoal. Same height, straight-on symmetrical and level, generous margin on all four sides. The entire audience of neighbors is now smiling right INTO THE LENS as for a joyful New Year's keepsake group photo. Soft golden glow with cool hints on faces, natural believable anatomy and distinct faces, high-quality wide-lens Russian comedy 35mm cinematography with warm film colors. ONE single real photo. NO graphic borders, no text, no writing or watermark, no collage, no split screen, no second screen behind the villagers.",
+      "archive_original": "06_finale_77_90/originals/shot_06_01_audience_end.png"
+    },
+    {
+      "scene": "6.2",
+      "position": "start",
+      "output": "06_finale_77_90/shot_06_02_snapshot_start.jpg",
+      "method": "freeze",
+      "references": [
+        "06_finale_77_90/shot_06_01_audience_end.jpg"
+      ],
+      "note": "Повтор последнего кадра 6.1 без изменений.",
+      "archive_original": "06_finale_77_90/originals/shot_06_02_snapshot_start.png"
+    },
+    {
+      "scene": "6.2",
+      "position": "end",
+      "output": "06_finale_77_90/shot_06_02_snapshot_end.jpg",
+      "method": "print_layout",
+      "references": [
+        "06_finale_77_90/shot_06_01_audience_end.jpg"
+      ],
+      "note": "Фотография шириной 1424 пикселя на листе 1496 × 933. Белые поля 36 пикселей, снизу 96. Поворот на 2,2 градуса против часовой стрелки. Фон с золотистыми огнями.",
+      "archive_original": "06_finale_77_90/originals/shot_06_02_snapshot_end.png"
+    },
+    {
+      "scene": "6.3",
+      "position": "start",
+      "output": "06_finale_77_90/shot_06_03_printer_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "06_finale_77_90/shot_06_04_reveal_start.jpg",
+        "02_03_cinema_v45_20_44/kf_01_3dedmoroz_projector_hall.jpg"
+      ],
+      "prompt": "Single horizontal 16:9 full-bleed photorealistic movie still. New macro insert three seconds earlier in the Russian New Year's live-action film. Image 1 gives the exact burgundy velvet and white fur sleeve and amber festive atmosphere. Image 2 gives the warm wooden table and out-of-focus string lights. Close tabletop three-quarter shot, eye level just above the table, 60mm lens: a single elegant small ivory portable dye-sublimation PHOTO PRINTER with a broad black paper slot sits on the oak table at center-left. A single small sheet of instant photo paper is JUST BEGINNING to come out of the front slot towards the camera, only the leading wide BLANK WHITE BORDER protrudes by about 2 centimetres and a very thin sliver of dark image. The rest of the small photograph is still inside. One tiny green light on the printer. At far right edge a hint of that deep burgundy sleeve with silver embroidery and fluffy white cuff, not touching anything yet. Background completely out of focus with amber Christmas lights, a little cool blue winter light. Crisp paper fiber and walnut, warm creamy natural light, refined Russian New Year cinema, intimate and believable, elegant tactile still life. No faces or hands, no text, words, logos, decorations on the printer, extra paper, collage or borders around frame.",
+      "archive_original": "06_finale_77_90/originals/shot_06_03_printer_start.png"
+    },
+    {
+      "scene": "6.3",
+      "position": "end",
+      "output": "06_finale_77_90/shot_06_03_printer_end.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "06_finale_77_90/shot_06_03_printer_start.jpg",
+        "06_finale_77_90/shot_06_02_snapshot_end.jpg"
+      ],
+      "prompt": "Use case: precise-object-edit. A single photorealistic horizontal 16:9 live-action macro film still. This is THREE SECONDS AFTER the first reference, on the same wooden table with the same warm string lights, exactly the same little ivory printer at screen left and burgundy silver embroidered velvet sleeve with fluffy white cuff entering from screen RIGHT. Now the slot of the ivory photo printer is EMPTY. A single adult man's natural bare hand emerging from the fur cuff on screen right has just picked up the ONE finished physical photograph, delicately holding it by its right white margin between thumb and fingers, lifting it up from the printer towards his chest. Show the physical, small, glossy landscape print sharply in focus in the center foreground, facing the camera, taking about half of frame width. It is the EXACT SAME white-bordered wide snapshot of the seated smiling cinema audience in reference 2 including the boy with mustard sweater by the woman in red in the first row, the blue seats, two trees and the bright projector at the back, all arranged as in the supplied print. Keep its bottom white margin wider. No lettering or captions. The softly blurred ivory printer behind the print is still on the table at left. The warm golden bokeh of ref 1, same depth and color. One large hand at right, one photograph, one printer, no duplicate paper, no face in the actual room. No graphic frame around the movie still.",
+      "archive_original": "06_finale_77_90/originals/shot_06_03_printer_end.png"
+    },
+    {
+      "scene": "6.4",
+      "position": "start",
+      "output": "06_finale_77_90/shot_06_04_reveal_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "02_03_cinema_v45_20_44/part1_last_frame.jpg"
+      ],
+      "prompt": "Create one new photorealistic movie still from the same contemporary Russian New Year film. 16:9 horizontal landscape, 1920×1080, a single live-action frame, edge to edge. Use the reference for the exact three complete Ded Moroz DISGUISES, height order, location, and lighting. Cut to a closer front-facing waist-up three-shot. The three performers stand close shoulder-to-shoulder facing the camera, same order as in the reference: medium height on left, slightly shorter in center, tallest on the right. All three are still fully disguised in the same rich dark burgundy velvet coats with silver scrollwork, thick white fur cuffs and collars, traditional jeweled red hats with white trim, white theatrical curls, snowy mustaches and long white false beards. Their own hair is hidden. The tall one on the RIGHT is glancing down fondly as his bare right hand slips a SMALL horizontal white-bordered instant print into the left breast pocket of his burgundy coat beside the fur trim, near his heart. Only the top edge of the small print is visible above the pocket. The other two exchange a mischievous look, each with a hand poised by the fur trim of their own hat ready to take it off, all hats still firmly on. Keep all six eyes and the small print visible, leave breathing room above the tallest hat. Intimate, warm 35mm Russian cinema, natural hands, nuanced skin and fabrics. Background in soft focus: same projection screen behind them, glowing golden garland on terracotta curtain at left, Christmas tree lights and cool blue winter window at right. Table, projector and sacks are below frame. No extra people, captions, text, frame borders or watermarks.",
+      "archive_original": "06_finale_77_90/originals/shot_06_04_reveal_start.png"
+    },
+    {
+      "scene": "6.4",
+      "position": "end",
+      "output": "06_finale_77_90/shot_06_04_reveal_end.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "06_finale_77_90/shot_06_04_reveal_start.jpg",
+        "00_references/снегурочки и дед мороз/2L4A9759.JPG",
+        "00_references/снегурочки и дед мороз/2L4A9775.JPG",
+        "00_references/снегурочки и дед мороз/2L4A9768.JPG"
+      ],
+      "prompt": "Edit still 1 to two seconds later, the comic reveal. Same shoulder-to-shoulder three-shot, same blocking, same burgundy velvet Ded Moroz coats with ornate silver embroidery and white fur, same hall, same screen, light, tree and camera. The trio have just removed ALL false beards, moustaches, wigs and hats. Show their true faces and real hair exactly as the three individual portraits, strictly in this order: LEFT woman from image 2 with her shoulder-length wavy dark hair and side part. CENTER slightly shorter woman from image 3 with long straight brown hair and bangs. RIGHT tallest clean-shaven man from image 4 with his short side-parted salt and pepper hair and slender face. Preserve each exact facial identity, age, features, complexion and proportions, no beautification. No original portrait backgrounds or outfits. All three are still wearing the embroidered coats, each holding their own removed fur hat bundled with its white beard below the chest at the bottom edge of frame. The small photo is completely inside the man's breast pocket. Happy knowing smiles, all looking straight into the lens, both eyes open on each person. A single natural photorealistic 35mm film frame, 16:9 horizontal landscape 1920×1080 edge to edge, no text, no borders, no panels, no other people.",
+      "archive_original": "06_finale_77_90/originals/shot_06_04_reveal_end.png"
+    },
+    {
+      "scene": "6.5",
+      "position": "start",
+      "output": "06_finale_77_90/shot_06_05_greeting_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "06_finale_77_90/shot_06_04_reveal_end.jpg"
+      ],
+      "prompt": "Edit the reference movie still by advancing only a split second. Capture the precise peak of a playful coordinated wink to the camera. ALL THREE people are now winking directly at the viewer, one eye fully closed on EACH face, the other eye clearly open and bright, with bigger genuinely warm, joyous smiles. The two women and the tall man lean a little closer together for this intimate final greeting. Keep their exact real facial identities, ages, facial features, hair, height order, and skin texture. Same camera axis, a subtle 8 percent push in on their faces keeping the top of the man's hair inside the frame. Same burgundy velvet Ded Moroz coats with ornate silver embroidery, same three removed jeweled red hats and white beards held at the lower edge of the frame, same small instant photo peeking from the man's breast pocket. Warm golden garland and Christmas tree bokeh, screen and terracotta curtain stay in exactly the same place. Single 16:9 horizontal landscape 1920×1080 edge-to-edge 35mm photorealistic film frame. No captions, text, borders, panels or other people.",
+      "archive_original": "06_finale_77_90/originals/shot_06_05_greeting_start.png"
+    },
+    {
+      "scene": "6.5",
+      "position": "end",
+      "output": "06_finale_77_90/shot_06_05_greeting_end.jpg",
+      "method": "existing_master_title",
+      "references": [
+        "06_finale_77_90/shot_06_06_title_card.jpg"
+      ],
+      "note": "Копия исходной заставки проекта. Сохранены шрифт, текст и знаки препинания."
+    }
+  ]
+}

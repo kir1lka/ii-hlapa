@@ -1,0 +1,133 @@
+{
+  "block": 5,
+  "title": "Свет, камера, чудо!",
+  "tool": "OpenAI ImageGen",
+  "mode": "built-in",
+  "note": "Paths are relative to the repository root. Where a reference is another frame from these blocks, it was supplied as the PNG before Full HD export. archive_original gives its path in the ZIP.",
+  "export": {
+    "width": 1920,
+    "height": 1080,
+    "format": "JPEG"
+  },
+  "images": [
+    {
+      "scene": "5.1",
+      "position": "start",
+      "output": "05_av_center_62_77/shot_05_01_doors_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "04_domino_41_62/shot_04_06_villagers_end.jpg",
+        "00_references/село дмитриевка/дк/IMG_20261215_154501.jpg"
+      ],
+      "prompt": "Create one photorealistic 16:9 widescreen movie still 1920x1080 from this Russian New Year comedy. The first photo is the preceding shot, the second is only an architecture reference for the real village hall. Continue the first shot a few moments later. CUT MUCH CLOSER, camera now halfway up the snowy steps behind the five neighbors, directly level with the people. Focus on the WHITE GLASS DOUBLE ENTRY doors with a yellow dot on each pane, bright welcoming amber foyer and tall white window grid filling most of the picture, two door leaves just parting with a sliver of light. The family has reached the top landing. Preserve the exact layout of the people seen from behind: the young mother in cranberry red quilted coat with cream beanie and scarf holds the mittened hand of the little boy in a mustard snowsuit with teal pompom hat in the middle, father in a dark teal puffer and navy hat on his right reaches out toward the white door handle. On the left the elderly couple in charcoal coat and fur hat and taupe coat with floral headscarf are a step behind. The concrete steps, iron railing to the left, flag, white-framed amber windows and exact proportions of the opening match the references. A few snowflakes, believable anatomy, natural motion, soft warm skin and rim light in cold blue twilight, cinematic 35mm ARRI Alexa film color. No additional people, no writing or signage, no watermarks, collage or borders.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_01_doors_start.png"
+    },
+    {
+      "scene": "5.1",
+      "position": "end",
+      "output": "05_av_center_62_77/shot_05_01_doors_end.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "05_av_center_62_77/shot_05_01_doors_start.jpg"
+      ],
+      "prompt": "One full-bleed cinematic widescreen 16:9 Russian New Year film still at 1920x1080. Advance this photo by three seconds. The five same neighbors are entering through the exact white-framed glass double doors. Both doors are NOW FULLY OPEN outwards toward camera, one glass panel on each side framing the scene with a yellow safety dot on each. On the right the father in dark teal puffer jacket and navy beanie holds the right door for the others while turning to smile at the boy. In the center the boy in mustard-yellow winter suit and teal pompom hat is crossing the threshold with his mother in cranberry coat and cream beanie, walking away from us INTO a glowing amber hall with a decorated lit New Year fir inside. The elderly couple in charcoal coat and fur hat and taupe coat with floral headscarf are a step behind them on the left, walking in. Closer, forward-tracking camera on the landing. The warm golden interior fills the center of the image, the door panels and snow remain visible on both sides. Match wardrobe, location, lighting, charming believable candid movement. No text, titles, collage or borders.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_01_doors_end.png"
+    },
+    {
+      "scene": "5.2",
+      "position": "start",
+      "output": "05_av_center_62_77/shot_05_02_projector_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "00_references/примеры зала/IMG_20261215_221145.jpg",
+        "00_references/примеры зала/IMG_20261215_221121.jpg",
+        "02_03_cinema_v45_20_44/part1_last_frame.jpg"
+      ],
+      "prompt": "Photorealistic live-action feature film still, widescreen 16:9 full bleed, one single image, 1920 × 1080. The FIRST photo supplies the exact front screen, black casing and copper ruched curtains of this intimate Russian village cinema. The SECOND supplies the back half of the same hall: low cream tiled ceiling with recessed rectangular light panels, wooden floor, rows of softly rounded orange upholstered seats with black armrests. The THIRD supplies the exact black rectangular projector, golden Christmas bulbs around the copper curtains, star-topped decorated fir tree to the right of the screen and cinematic warm color, exclude the three men, table and bags. Shoot from high behind the audience over their heads, near a ceiling-mounted black projector. Bold three-dimensional diagonal perspective: the matte black projector is prominent in the upper left foreground on a short metal ceiling bracket, seen from its back and side and aimed toward the screen; the big blank off-white screen with copper curtains stands at the far center right. The projector is still OFF: no beam, no screen content yet. Lower third: softly out-of-focus orange seat backs and the backs of several rows of village families already seated facing the screen. Quiet, expectant, warm atmosphere with restrained ceiling light starting to dim, golden holiday glow and a little cool blue winter light. Realistic scale of a compact rural community hall. ARRI Alexa with 30mm lens and fine film grain. No captions, typography, logos, borders, black bars, collage or text overlays.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_02_projector_start.png"
+    },
+    {
+      "scene": "5.2",
+      "position": "end",
+      "output": "05_av_center_62_77/shot_05_02_projector_end.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "05_av_center_62_77/shot_05_02_projector_start.jpg"
+      ],
+      "prompt": "Lighting and projection edit, same 16:9 widescreen full-bleed live action photograph. Preserve the reference image exactly in composition, perspective, projector, mount, orange seats, people, left windows, curtains, screen, festive bulbs and Christmas tree. Show this precise moment three seconds later. The overhead light panels are now OFF, the hall has gone dark but the golden garland and tree are still glowing. The projector has just turned ON. A single beautiful, clearly visible, widening, soft-edged beam of cool white-blue cinema light starts precisely at the lens on the RIGHT edge of the foreground black projector near (41%,31%) and points diagonally down toward the center of the far screen, widening across the distance. Subtle shimmering dust motes in the translucent cone above the audience. The screen now displays a breathtaking realistically photographed star-filled deep blue night sky and a luminous diagonal wisp of the Milky Way, perfectly contained inside the screen rectangle. Reflect the soft blue light on the spectators' hair and floor and balance with the real golden fairy lights. Retain rich human detail in shadows. Photorealistic cinematic still, restrained flare and real optical falloff. No additional light sources or beams, no captions or writing, no graphics, no border, no black bars or frames.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_02_projector_end.png"
+    },
+    {
+      "scene": "5.3",
+      "position": "start",
+      "output": "05_av_center_62_77/shot_05_03_seats_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "00_references/примеры зала/2 тип/IMG_20261216_145127.jpg",
+        "04_domino_41_62/shot_04_04_bunny_start.jpg"
+      ],
+      "prompt": "Photorealistic live-action Russian New Year cinema, a single full-bleed widescreen 16:9 film still, 1920 × 1080. Use the FIRST image as the exact location: intimate village hall, closely spaced straight rows of burgundy upholstered fold-down cinema seats, black armrests, pale creamy yellow walls, two modest landscape paintings and copper-toned draped side door, warm wood floor. Looking from near the stage obliquely toward the audience as in that reference. The screen is off camera toward the upper RIGHT from their point of view in this image. Use the SECOND image for the EXACT same small blond boy in white fluffy bunny ears with soft pink centers, light grey plush vest over white long sleeves, and his same young brunette mother with a loose bun, small golden hoops, olive jacket and oatmeal scarf. Medium wide intimate shot, 35mm at a child's eye level. In the center foreground near the end of a row the boy is still standing directly in front of his burgundy seat, poised to sit down, his mother immediately on his right bending forward to help him settle, the mustard yellow puffer and blue winter cap already folded over her arm. The boy looks excitedly at his mother. Keep ears fully in frame. Behind them small groups of Russian villagers, parents, children and older people are finding their places, some already seated, taking off scarves, slipping past each other. Genuine unposed moment. Discreet warm New Year fairy lights around the curtained side door, golden light with soft shadow, realistic warm skin tones. No stage, no screen, no blank foreground seat wall, no cardboard boxes, no readable writing, subtitles, watermarks, borders, split screens or black bars.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_03_seats_start.png"
+    },
+    {
+      "scene": "5.3",
+      "position": "end",
+      "output": "05_av_center_62_77/shot_05_03_seats_end.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "05_av_center_62_77/shot_05_03_seats_start.jpg",
+        "05_av_center_62_77/shot_05_04_faces_start.jpg"
+      ],
+      "prompt": "Identity-preserving photo edit. ONE full-bleed 16:9 widescreen Russian live-action cinema still. The FIRST photo locks the camera position, medium-wide shot, people, and exact hall. Show the SAME room and same shot 3 seconds later. EVERYONE has now sat down. Mid foreground the same small child is now SEATED in his burgundy chair wearing the same fuzzy soft grey vest, white sleeves and pink-lined white bunny-ear headband. His wide bright eyes look up in astonishment toward the unseen movie at upper SCREEN RIGHT, mouth opening as he says 'wow'. His brunette mother with the olive jacket and knit scarf has also SAT DOWN in the adjacent seat to his right, holding the folded mustard yellow coat and blue cap on her lap, leaning gently toward her son with an affectionate smile. The SECOND photo supplies the boy's face and expression, direction of gaze, mother and color of light only. Stay medium wide with the whole seated audience around the two, clearly retaining the little girl in her white dress on the left, burgundy chairs and rows of parents, children and villagers now turning their heads expectantly up toward screen right. Lower the ambient light to a cozy dim interior with cool blue reflected light from the off-camera starry night shown on screen. Amber rim light, warm garland on the draped side door, paintings on pale walls still visible. Natural warm skin, ARRI Alexa with 35mm lens, delicate film grain, realistic off-camera light. Screen remains out of view. No text, graphics, lettering, letterboxing, borders or collage.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_03_seats_end.png"
+    },
+    {
+      "scene": "5.4",
+      "position": "start",
+      "output": "05_av_center_62_77/shot_05_04_faces_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "04_domino_41_62/shot_04_04_bunny_start.jpg",
+        "00_references/примеры зала/2 тип/IMG_20261216_145127.jpg"
+      ],
+      "prompt": "Identity-preserving photo edit. One full-bleed 16:9 widescreen 1920 × 1080 live-action movie still from a warm Russian New Year family film. FIRST reference locks the exact little boy's face, wispy light blond fringe, white and pink plush bunny-ear headband, fuzzy pale grey vest, white sleeves, and the same mother (brunette loose bun, small gold hoop earrings, olive jacket and beige knit scarf). SECOND image gives the real location, burgundy cloth cinema seats in a small pale yellow village auditorium. They are now seated inside this darkened cinema. Very intimate cinematic close-up at the child's eye level. The boy's face fills the left-center in a natural three-quarter view, both pink-lined white ears fully visible with breathing room at the top. He tips his head a little up and toward screen RIGHT watching the off-camera film with wide sparkling eyes and parted lips in quiet astonishment. Just behind on the right, his mother sits in the adjacent seat smiling softly at her child, a little out of focus. They have removed winter hats and he has removed outerwear. A very gentle wash of luminous midnight blue, cyan and gold from an unseen cosmic film shapes his cheeks, tiny starry catchlights reflected INSIDE his eyes. Warm amber rim on his hair, realistic skin and fine eyelashes. Distant out-of-focus burgundy seat backs, deep gentle shadows, subtle warm fairy-light bokeh. ARRI Alexa, 65mm portrait lens, f/2. Keep the magic entirely in reflected light and real human emotion. No literal stars painted on skin, no graphics, no visible screen, no text or symbols, no watermark, no frame or letterbox, no collage.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_04_faces_start.png"
+    },
+    {
+      "scene": "5.4",
+      "position": "end",
+      "output": "05_av_center_62_77/shot_05_04_faces_end.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "04_domino_41_62/shot_04_06_villagers_start.jpg",
+        "00_references/locations/ref_loc_av_center_hall.jpg",
+        "05_av_center_62_77/shot_05_04_faces_start.jpg"
+      ],
+      "prompt": "Photorealistic live-action 16:9 widescreen intimate portrait of a Russian elderly couple at a cinema. ONE full-bleed movie still. FIRST photo: preserve exactly the identities, facial features, natural laughter lines and hair color of the TWO ELDERLY NEIGHBORS AT THE FAR LEFT ONLY. SECOND photo: location, intimate Dmitrievka cinema with dark navy cushioned seats and vertical warm oak acoustic wall slats, the off-camera screen is in front of them. THIRD photo: cinematic color, emotion, off-camera light and eyeline only. The couple is now indoors seated side by side, close together, viewed from the front, shoulder-up two-shot from just below their eye level, heads fully framed. The same elderly man on the left has removed his fur hat, revealing short silver hair; he wears a charcoal grey wool sweater. Beside him on the right, the same elderly woman with her soft grey hair uncovered now has her exact cream floral patterned shawl draped over her shoulders. As blue-green aurora colors from the unseen nature film pass gently over their faces, the grandfather looks up toward the screen at upper frame RIGHT with an almost childlike sense of wonder, and she steals a tender amused glance toward him. Intimate candid expressions and tiny starry catchlights in both pairs of eyes. Natural skin, subtle golden rim light, other seated adults very softly blurred in dark blue cinema seats and wood slats in the background. Warm points of holiday bokeh. ARRI Alexa, 65mm portrait lens. No children in frame, no hats, no other foreground subjects, no visible screen or literal images painted on skin. No text, borders, black bars, collage, watermarks or logos.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_04_faces_end.png"
+    },
+    {
+      "scene": "5.5",
+      "position": "start",
+      "output": "05_av_center_62_77/shot_05_05_together_start.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "00_references/locations/ref_loc_av_center_hall.jpg"
+      ],
+      "prompt": "Transform the reference into ONE full-bleed 16:9 widescreen photoreal Russian New Year film still at 1920x1080. Keep EXACTLY this auditorium, same oak slatted walls, dark blue seat spacing, charcoal wall panels, wood-front stage, discreet speakers, decorated fir and garlanded door to the screen's right. Now DURING the movie, lights dimmed to deep blue with warm narrow amber side-light strips and tree lights. Cinematic slightly lower camera view looking over the shoulders of the last row, gently out-of-focus silhouettes of villagers on the bottom edge framing a beautiful huge luminous projection screen with a stunning documentary image of the curved blue Earth, ocean and clouds, thin atmosphere and a brilliant GOLDEN sunrise just peeking over its horizon in a dark star-filled sky. Keep this imagery entirely inside the screen rectangle. Fill the blue seats with a natural mixed-age Russian village audience, parents, children and older people seen from behind, each person individually seated and watching, heads at varied heights, colorful indoor sweaters, warm individual rim lights. No standing, no winter hats, no duplicate people, no figures in front of screen. Intimate scale, natural film grain, real cinema contrast, inviting warm emotion, ARRI Alexa 35mm. No text, captions, logos, extra framing, borders, collages or black bars.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_05_together_start.png"
+    },
+    {
+      "scene": "5.5",
+      "position": "end",
+      "output": "05_av_center_62_77/shot_05_05_together_end.jpg",
+      "method": "OpenAI ImageGen",
+      "references": [
+        "04_domino_41_62/shot_04_06_villagers_start.jpg",
+        "00_references/locations/ref_loc_av_center_hall.jpg"
+      ],
+      "prompt": "ONE wide full-bleed photorealistic 16:9 Russian live-action holiday cinema still, 1920x1080. The FIRST photo supplies the exact faces, ages, family and neighbors. The SECOND is the exact cinema: dark navy upholstered seats, alternating oak slats and charcoal acoustic panels, warm concealed lighting. They have arrived, taken off their winter outerwear and hats and are all watching a film together INDOORS. Reverse angle camera at seated eye level near the screen looking diagonally INTO the audience. The screen is off-camera. Delighted candid medium shot of these same FIVE friends in the FRONT ROW, waist-up from screen left to right: the dark-bearded young father in a dark teal pullover, his little boy with short light brown hair wearing a mustard yellow knit sweater, the mother with loose wavy chestnut hair wearing cranberry red, the grandmother with a cream floral fringed shawl draped over her shoulders, the grandfather with silver hair wearing charcoal wool. The amazed child in yellow is excitedly pointing up at something just above the camera and his laughing mother and the neighbor lady are exchanging a warm amused glance. Father smiles down at the boy, grandfather is enthralled by the screen. A full house of other different villagers of all ages seated naturally in the softly defocused rows behind, warm fairy lights along walls. Luminous cool blue and golden projection glow on faces, very natural skin and realistic hands, subtle grain, ARRI Alexa 35mm. Capture spontaneous human interaction. NO screen behind audience, no winter coats, no snow, no indoor hats, no words, borders, black bars, collage, graphics or watermark.",
+      "archive_original": "05_av_center_62_77/originals/shot_05_05_together_end.png"
+    }
+  ]
+}
