@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_04b_bunny_close_3s_1080p.mp4",
+  "scene": "4.4b Ушки остаются — крупный портрет (first_image only)",
+  "segment": "0:54.35-0:56.0 (paired with 0.0-1.35s of 4.4a)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AXGJcLJqSzCZAs3851GbvYmznz2lliy94xknGLUUmVwfz54smiLK43tVB4fNQ1RXd98WJiQp",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_04_bunny_end.jpg",
+  "tail_image_local": null,
+  "prompt": "Single-take close-up widescreen 16:9 Russian live-action New Year family comedy portrait at the little boy's eye level inside the warm sunlit Russian kindergarten hall from the first frame, 35mm anamorphic cinema look, STEADY CAMERA with only an imperceptible gentle warm breathing feel (strictly ZERO cuts, ZERO clothing morphing, ZERO object distortion). 0.0-1.4s: Starting seamlessly from the exact first frame, the loving smiling mother gently zips the metal zipper of the boy's yellow winter puffer jacket smoothly up the final inch right under his chin with a crisp subtle zipper sound and affectionately tucks the cozy fleece collar. 1.4-3.0s: The delighted little boy bursts into bright genuine joyful laughter looking up at his mother and gives a happy little nod so both tall white-and-pink plush bunny ears perched proudly on top of his blue knitted pom-pom winter hat wiggle playfully (keep both plush bunny ears 100% visible inside the frame); in the softly blurred background, the warm smiling teacher finishes adjusting the pink and blue winter jackets of the two giggling girls wearing snowflake tiaras on their knit beanies. Cinema audio: one crisp gentle zipper pull-up sound, bright natural child laughter, soft fabric rustle, underpinned by light playful accelerating New Year pizzicato strings; strictly NO spoken words, NO dialogue, NO gibberish, NO subtitles or watermarks."
+}

@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_02_olivier_3s_1080p.mp4",
+  "scene": "4.2 Один огурец — и готово",
+  "segment": "0:47-0:50",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AaHn7k0YYa2agA44qzjTDi2SlhfDAjWO2R8Rqqf8A9-4JnhBeZ5EufL2ZdG99-E889qS-MmH",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_02_olivier_start.jpg",
+  "tail_image_local": "04_domino_41_62/shot_04_02_olivier_end.jpg",
+  "prompt": "Widescreen 16:9 Russian live-action New Year family comedy inside a cozy modern village kitchen with warm tungsten lighting, glowing window fairy lights, and blue twilight snow outside, 35mm anamorphic cinema look. Preserve exact identity, clothing, table props, lighting, and kitchen layout from the first and tail frames. 0.0-0.8s: Starting seamlessly from the first frame, the man in the red-and-navy plaid shirt solemnly releases the single round green cucumber slice right onto the top center of the clear glass bowl of Olivier salad; the kitchen knife stays untouched on the wooden cutting board. 0.8-1.3s: A subtle messenger notification chime sounds and his eyes dart quickly to the glowing smartphone screen lying on the table beside the jar of peas; his face brightens decisively. 1.3-2.2s: With comical swift efficiency, he picks up the transparent blue-rimmed lid from the lower right and snaps it firmly onto the glass salad bowl with a crisp satisfying click, keeping the single cucumber slice visible right on top under the lid. 2.2-3.0s: He grabs his smartphone in his right hand and strides briskly away toward the left exit out of focus, while the camera gently pushes slightly forward and holds crisp focus on the covered Olivier salad bowl, settling pixel-exact onto the tail frame. All other kitchen props (knife, cutting board, peas jar, mayo pouch, tangerines, window snowflakes) remain rock-solid and stationary. Cinema audio: single crisp chopping-board tap right at the start, subtle messenger ping, crisp plastic lid snap, brisk footsteps, underpinned by light playful accelerating New Year pizzicato strings; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}

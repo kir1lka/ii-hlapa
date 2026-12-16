@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_05_officer_3s_1080p.mp4",
+  "scene": "4.5 Участковый меняет маршрут",
+  "segment": "0:56-0:59",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AWY1TtFSGD8r7J9iJUhWtnh5mGjXLnwKmndmRvG9MxHxlGeQtmRggxpqcnDrK1vvLF8a1eN5",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_05_officer_start.jpg",
+  "tail_image_local": "04_domino_41_62/shot_04_05_officer_end.jpg",
+  "prompt": "Continuous single-take widescreen 16:9 Russian live-action New Year family comedy shot on a snowy contemporary Russian village street at blue-hour winter twilight with warm glowing streetlights and garland-lit brick houses, 35mm anamorphic cinema look, ZERO hard cuts. Preserve exact identity, uniform patches, fur ushanka, snowy spruce trees, brick houses, warm streetlights, and background elderly couple from the first and tail frames. 0.0-1.0s: Starting smoothly from the exact first frame, a crisp familiar messenger notification chime sounds; the friendly Russian village police officer in his dark navy winter uniform and black fur ushanka stands paused on the snowy street reading the invitation on the single black smartphone held in his left hand. 1.0-1.8s: Finishing the message, he looks up eagerly toward screen right and breaks into a wide, warm, genuine smile. 1.8-3.0s: He smoothly slips the smartphone into his left jacket pocket, pivots naturally through his shoulders and hips toward screen right, and sets off with an energetic long confident stride across the snowy road while the camera tracks very gently with his step, landing pixel-exact onto the smiling profile stride of the tail frame. Keep the snowy pines, glowing streetlights, garland-lit brick house, and the elderly couple walking slowly forward in the background completely steady and natural. Cinema audio: one crisp pleasant messenger notification chime right at the start, a brief crisp winter hush, then brisk heavy boots crunching on snow, underpinned by light playful accelerating New Year pizzicato strings; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}

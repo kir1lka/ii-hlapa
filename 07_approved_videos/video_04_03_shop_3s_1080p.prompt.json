@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_03_shop_3s_1080p.mp4",
+  "scene": "4.3 «Скоро вернусь»",
+  "segment": "0:50-0:53",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "Adx0jCuBV5C-SzaEgLNkQtGpmRFyAnomYSe-dXkGa24OD26_HhgAnGCvbVIDW8XzDLcug3jb",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_03_shop_start.jpg",
+  "tail_image_local": "04_domino_41_62/shot_04_03_shop_end.jpg",
+  "prompt": "Widescreen 16:9 Russian live-action New Year family comedy outside the real Dmitrievka village shop entrance on a snowy winter afternoon, 35mm cinema look, rock-solid locked camera (no zoom or drift). Preserve exact identity, clothing, shop interior, reflections, white glass door frame, brass hook, hanging string, and typography from the first and tail frames. 0.0-1.1s: Starting directly from the first frame outside on the porch, the smiling shopkeeper (hair in a bun, beige knit turtleneck, burgundy apron under open dark navy quilted jacket) smoothly flips the weathered cream hanging door sign 180 degrees around on its hanging string with her fingertips from its green \"ОТКРЫТО\" face to its clean reverse side reading exactly \"СКОРО\" on the top line and \"ВЕРНУСЬ\" on the bottom line in crisp red Cyrillic letters. 1.1-1.9s: She releases the plaque so it settles gently against the glass door and pulls/checks the white door handle firmly shut, triggering a bright single brass shop-door bell chime inside. 1.9-3.0s: Beaming eagerly, she turns briskly and hurries off toward the left edge of the frame, leaving the steady legible \"СКОРО ВЕРНУСЬ\" plaque hanging cleanly on the glass door on screen right, landing pixel-exact onto the tail frame. Keep the shop facade, glass door reflections, and printed Cyrillic letters strictly rigid and physically attached to the wooden sign; zero animated or garbled letters, no extra signage. Cinema audio: gentle wooden tap of flipped sign against glass, crisp door latch click, one bright cheerful brass shop-door bell ring, light brisk footsteps on snowy porch, underpinned by light playful accelerating New Year pizzicato strings; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}

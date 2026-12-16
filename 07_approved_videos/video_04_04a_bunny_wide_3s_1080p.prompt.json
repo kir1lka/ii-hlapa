@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_04a_bunny_wide_3s_1080p.mp4",
+  "scene": "4.4a Ушки остаются — общий план (first_image only)",
+  "segment": "0:53-0:54.5 (trimmed to ~1.5s in master)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "ATnIn-EMPbZKtDgR76oGe7ZCfJv3ROjl8YW5wT29ynzkgzFj3UnkvYEgnuJZxUZYL5PX0rq-",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_04_bunny_start.jpg",
+  "tail_image_local": null,
+  "prompt": "Single-take widescreen 16:9 Russian live-action New Year family comedy inside the warm sunlit Russian kindergarten hall from the first frame, 35mm cinema look, STEADY TRIPOD CAMERA (strictly ZERO cuts, ZERO sudden clothing swaps or teleporting, ZERO object morphing). 0.0-1.2s: Starting smoothly from the exact first frame, the warm smiling kindergarten teacher in the cream blouse gestures cheerfully toward the doorway as the two little girls in sparkly white snowflake dresses giggle excitedly and bounce on their toes; the happy little boy in the plush grey bunny costume and white-and-pink bunny ears looks up laughing at the teacher and turns eagerly toward his mother. 1.2-3.0s: His smiling mother smoothly helps guide his right arm and then his shoulders into his yellow winter puffer jacket while the little boy giggles joyfully; the blue knitted pom-pom hat sits untouched on the wooden bench in the lower right foreground, and the father in the background steps forward cheerfully with the red backpack. Completely continuous natural live-action motion with ZERO cuts. Cinema audio: joyful child giggles, soft winter jacket rustle, warm festive kindergarten bustle, underpinned by light playful accelerating New Year pizzicato strings; strictly NO spoken words, NO dialogue, NO gibberish, NO subtitles or watermarks."
+}

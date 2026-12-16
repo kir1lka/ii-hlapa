@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_01_goat_4s_1080p.mp4",
+  "scene": "4.1 Коза на шаг впереди",
+  "segment": "0:43-0:47",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AbxiKEWJSrkjp37EgPRKu1UL5XJeG29_LNlUyvXr8Nv1mIA51uOgiXdoj09vY1P00fE99G8Z",
+  "creditsConsumed": 40.0,
+  "duration": "4",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_01_goat_start.jpg",
+  "tail_image_local": "04_domino_41_62/shot_04_01_goat_end.jpg",
+  "prompt": "Widescreen 16:9 Russian live-action New Year family comedy, contemporary snowy Belgorod village, 35mm anamorphic cinema look with crisp blue winter snow and warm glowing house windows. Preserve exact identities, clothing, architecture, proportions, and lighting from the first and tail frames. 0.0-0.9s: Starting directly from the tight profile first frame, the clever white bearded goat with two swept-back horns deftly nudges the dark metal sliding bolt on the wooden gate with its nose; the latch clicks and slides open with a crisp metallic scrape. 0.9-1.6s: The wooden gate swings open outward with a creak as the goat pushes briskly through, while the surprised woman in the grey cable-knit beanie, dark navy coat, green-and-cream striped scarf, and knitted mittens clutching hay gasps and reaches out after it. 1.6-4.0s: Clean action cut to the snowy lane outside the green metal fence, low knee-height tracking pan left following the white goat as it bounds joyfully and energetically across the snowy road kicking up bright powdery snow spray, already several meters ahead, while the same woman bursts out through the open wooden gate on the right chasing after it with one arm outstretched and hay still in her other hand, landing seamlessly on the exact wide composition and mid-leap pose of the tail frame. Strictly one white goat and one woman throughout, completely natural animal and human anatomy, crisp winter snow spray. Cinema audio: crisp metallic bolt scrape, wooden gate hinge creak, one cheerful short goat bleat, brisk hoof beats and snow crunches, underpinned by lively accelerating playful New Year pizzicato strings; strictly NO spoken words, NO voices, NO gibberish, NO watermarks or subtitles."
+}

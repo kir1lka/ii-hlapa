@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_06_villagers_5s_1080p.mp4",
+  "scene": "4.6 К клубу всем селом",
+  "segment": "0:59-1:04",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AVPS7eP3l_VeIg4tn_jZaJdGNg1sTm6_Z1vLhTIO0w_I13SRz2yZGGJoZQ2a_8A-44ox8VtW",
+  "creditsConsumed": 50.0,
+  "duration": "5",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_06_villagers_start.jpg",
+  "tail_image_local": "04_domino_41_62/shot_04_06_villagers_end.jpg",
+  "prompt": "Widescreen 16:9 Russian live-action New Year family cinema in a snowy contemporary Belgorod village at blue-hour winter twilight with gently falling snowflakes and warm amber holiday lights, 35mm anamorphic film look. Preserve exact identities, winter outfits, architecture, and lighting from the first and tail frames. Two clean full-screen shots with one crisp cinematic straight cut (NO architectural morphing or split-screen): 0.0-2.4s: Starting seamlessly from the exact first frame on the snowy village street, the joyful mother in the burgundy-red quilted coat and cream knit hat waves warmly to the approaching elderly couple (grandfather in fur ushanka and grandmother in floral patterned shawl arm-in-arm) who wave back smiling; the excited little boy in the yellow snowsuit bounds cheerfully forward while the smiling father in the dark teal puffer steps out through the open green yard gate to join them, and all five turn together walking happily along the snowy lane. 2.4-5.0s: Clean cinematic straight cut directly behind the exact same five villagers (elderly couple arm-in-arm on left, mother in burgundy coat, little boy in yellow snowsuit skipping happily holding both parents' hands, father in dark teal puffer on right) walking up the snowy steps toward the glowing cream facade of the real Dmitrievka House of Culture with its garland-lit triangular pediment, iron ramp on the left, glowing Christmas-tree windows, and white glass entrance doors STILL CLOSED, camera gliding gently forward behind them and landing pixel-exact onto the tail frame. Cinema audio: gentle footsteps crunching in snow, warm uplifting New Year orchestral strings softly underneath, and a clear, warm, kind Russian grandfather narrator voiceover (deep gentle storybook Russian male voice) speaking unhurriedly with a short smiling pause before the final three words: \"Оказывается, есть новости, ради которых можно отложить даже самые важные дела... Ну, почти все!\" Strict vocal silence immediately after the final word \"все!\" — strictly NO extra words, NO trailing speech, NO dialogue from the villagers, NO subtitles or watermarks."
+}

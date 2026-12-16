@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_05_officer_3s_1080p_v2.mp4",
+  "scene": "4.5 Участковый меняет маршрут (v2, first_image only)",
+  "segment": "0:56-0:59",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AacQ6KTBxCsU_8qVT8R2GeA9A9e-x6oerdTns6Zz2Enyx7Gz2SeolQJVLkTSgRDnDls74ihY",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_05_officer_start.jpg",
+  "tail_image_local": null,
+  "prompt": "Single-take widescreen 16:9 Russian live-action New Year family comedy shot on the snowy Russian village street from the first frame at blue-hour winter twilight, 35mm cinema look, STEADY TRIPOD CAMERA with only a tiny natural gentle pan right at the end (strictly ZERO cuts, ZERO warping, ZERO background jumps or zooming). Keep the snowy spruce trees, glowing streetlights, garland-lit brick houses, and the elderly couple walking naturally forward in the background completely realistic and stable. 0.0-1.0s: Starting smoothly from the exact first frame, a crisp familiar messenger notification chime plays; the friendly Russian police officer in his dark navy winter uniform and black fur ushanka looks down at the single black smartphone in his left hand reading the invitation message. 1.0-1.8s: Finishing reading, he looks up eagerly toward screen right and breaks into a wide, warm, genuine smile. 1.8-3.0s: He smoothly slips the smartphone into his left coat pocket, pivots naturally through his shoulders and hips toward screen right, and strides off briskly and energetically toward the right edge of the frame across the snowy road with confident footsteps kicking light snow. Cinema audio: one crisp pleasant messenger notification chime right at the start, a brief crisp winter hush, then energetic boots crunching on snow, underpinned by light playful accelerating New Year pizzicato strings; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}

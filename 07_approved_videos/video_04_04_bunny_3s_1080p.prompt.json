@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_04_bunny_3s_1080p.mp4",
+  "scene": "4.4 Ушки остаются",
+  "segment": "0:53-0:56",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "ASx7rwQptSlRsV-lbsVAefhdQ_MIv5Zqt-qn7Mwb1SLkhVaZ7yonyOjslFib0AclyTiiNaxB",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_04_bunny_start.jpg",
+  "tail_image_local": "04_domino_41_62/shot_04_04_bunny_end.jpg",
+  "prompt": "Widescreen 16:9 Russian live-action New Year family comedy inside a warm sunlit Russian kindergarten hall with a glowing decorated Christmas tree, 35mm cinema look. Preserve exact identities, children's faces, clothing, room layout, and lighting from the first and tail frames. 0.0-0.9s: Starting directly from the first frame, the smiling kindergarten teacher in a cream blouse gestures cheerfully toward the doorway while the two little girls in sparkly snowflake dresses giggle excitedly; the little boy in the plush grey bunny costume and white-and-pink bunny ears turns happily toward his mother as she lifts his yellow winter puffer jacket onto his shoulders. 0.9-1.9s: Clean match-cut on the mother's hands fastening the jacket to moments later — now the two background girls wear cozy pink and blue puffers with their snowflake tiaras on top of knit hats, helped by the smiling teacher, while the boy wears his zipped yellow winter jacket and blue pom-pom knit hat with his tall white-and-pink plush bunny ears perched proudly right on top. 1.9-3.0s: Gentle close push-in at the boy's eye level as his smiling mother smoothly zips the yellow jacket all the way up under his chin and the boy laughs joyfully up at her with sparkling eyes, landing pixel-exact onto the tail frame with both tall plush bunny ears fully inside frame. Natural joyful child giggles, crisp winter jacket rustle, clear single zipper zip-up sound, underpinned by light playful accelerating New Year pizzicato strings; strictly NO spoken words, NO dialogue, NO gibberish, NO subtitles or watermarks."
+}

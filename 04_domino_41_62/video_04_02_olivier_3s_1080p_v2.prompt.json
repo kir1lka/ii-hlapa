@@ -1,0 +1,15 @@
+{
+  "clip": "video_04_02_olivier_3s_1080p_v2.mp4",
+  "scene": "4.2 Один огурец — и готово (v2, first_image only, locked tripod)",
+  "segment": "0:47-0:50",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "Af61b9e1KyY0gXXV4FR80zgTY2vvsUHr2TArfjBRIjNJBkj1xInqqiZysjLLiOjYRztqP1zJ",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "04_domino_41_62/shot_04_02_olivier_start.jpg",
+  "tail_image_local": null,
+  "prompt": "Single-take widescreen 16:9 Russian live-action New Year family comedy inside the cozy modern village kitchen from the first frame, 35mm cinema look, LOCKED STATIC TRIPOD CAMERA (strictly ZERO zoom, ZERO push-in, ZERO camera movement). EVERY static object on the table stays 100% fixed in exact size, shape, and position throughout the entire shot (cutting board, kitchen knife, jar of peas with spoon, glass Olivier salad bowl, mayonnaise pouch, bowl of tangerines, kitchen towel, fairy-lit winter window — zero sliding, shrinking, growing, or appearing/disappearing objects). 0.0-0.7s: Starting seamlessly from the exact first frame, the man in the red-and-navy plaid shirt solemnly releases the single green cucumber slice right onto the top center of the glass bowl of Olivier salad. 0.7-1.2s: A soft messenger notification chime sounds and the smartphone lying on the table lights up brightly; his eyes glance sharply down at the glowing screen and he breaks into a decisive, happy smile. 1.2-2.2s: With brisk comedic efficiency, his left hand picks up the clear blue-rimmed lid from the lower right of the table and presses it firmly onto the glass salad bowl with a crisp snap (the single cucumber slice stays clearly visible under the transparent lid), while his right hand picks up the smartphone from the table. 2.2-3.0s: Clutching the smartphone, he straightens up and strides briskly away out of frame toward the left, leaving the stationary warm kitchen table completely undisturbed in crisp focus with the covered Olivier salad bowl in its exact original spot and size. Cinema audio: subtle messenger ping, crisp plastic lid snap, brisk footsteps, light playful accelerating New Year pizzicato strings underneath; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}
