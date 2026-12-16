@@ -1,0 +1,37 @@
+{
+  "clip_id": "clip_02C_ots_show_6s",
+  "storyboard_slot": "Block 2 Part C: 0:27-0:33 (6s) — Seamless OTS orbit showing MAX screen (3 -> 20) & dialogue",
+  "status": "approved_draft_active",
+  "video_file": "07_approved_videos/clip_02C_ots_show_6s.mp4",
+  "assembled_block_file": "07_approved_videos/clip_02_block2_full_15s.mp4",
+  "tool": "image_to_video",
+  "draft_model": "kling-video-v3_0",
+  "draft_resolution": "720p",
+  "draft_credits_consumed": 54.0,
+  "draft_generation_id": "AZzrPIFgKMaXHwbSGGqRXq76sM7ZD4OKMithQ-aLVnKI30l9H3md3evGIBnkqJ6e4wRThNMM",
+  "recommended_final_upgrade": {
+    "tool": "image_to_video",
+    "model": "kling-video-v4_0",
+    "resolution": "1080p",
+    "note": "Or kling-video-v3_0 1080p/4k with prefer_multi_shots=false and enable_audio=true (first_image=last frame of 2B, tail_image=shot_02_05)."
+  },
+  "parameters": {
+    "duration": "6",
+    "resolution": "720p",
+    "prefer_multi_shots": "false",
+    "enable_audio": "true"
+  },
+  "references": [
+    {
+      "slot": "first_image",
+      "local_path": "07_approved_videos/clip_02B_place_and_type_4s.mp4 (last frame extracted)",
+      "role": "Exact last frame of Clip 2B for zero-jump continuity"
+    },
+    {
+      "slot": "tail_image",
+      "local_path": "02_secret_op_18_33/shot_02_05_read_counter_29_33.jpg",
+      "role": "OTS left-shoulder framing with Woman #1 remaining visible on left showing iPhone MAX Read 20 screen simultaneously to camera and the two other actors"
+    }
+  ],
+  "prompt": "Live-action Russian New Year comedy film, 6 seconds, ONE continuous unbroken fluid camera orbit shot (NO jump cuts, NO disappearing characters). Starting seamlessly from the exact first frame, Woman #1 (standing on the left in red Ded Moroz costume with white fake mustache and curly beard) NEVER leaves the frame — as the camera smoothly arcs around to the left behind her left shoulder into the over-the-shoulder framing of the tail frame, Woman #1 raises and angles her black iPhone 17 Pro so all three characters and the camera see the dark-doodle MAX chat screen together! Woman #2 (straight bangs, beard securely under nose) and the tall man on the right step slightly closer and gaze happily directly into her phone screen beside the flat black projector and red sack. At 1.5s, Woman #1 looks thoughtfully at the screen and says clearly in natural Russian verbatim: \"Пока трое.\" followed by a brief pause as cheerful rapid smartphone notification chimes ring and the gray incoming villager replies appear on the phone screen (strictly NO extra blue or purple outgoing bubbles). At 3.8s, Woman #2's eyes widen with delight and the tall man smiles proudly while Woman #1 exclaims happily in clear Russian verbatim: \"О, уже двадцать!\" and stops speaking completely right after \"двадцать!\" with zero extra words or syllables. Warm practical lighting, 35mm cinema, no watermarks."
+}

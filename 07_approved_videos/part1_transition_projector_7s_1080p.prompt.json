@@ -1,0 +1,14 @@
+{
+  "clip": "part1_transition_projector_7s_1080p.mp4",
+  "segment": "0:20-0:27 (Part 1 of 0:20-0:44 cinema rebuild)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "Adi70QVCqNXZHxwvvLhTj3t_x-FjAmrQV_zPqlXAomGmUlFFOcfUtY6OJ0Vwtl9ZQuqRNEWd",
+  "creditsConsumed": 70.0,
+  "duration": "7",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "02_03_cinema_v45_20_44/start_block1_last_frame.jpg",
+  "tail_image_local": "02_03_cinema_v45_20_44/kf_01_3dedmoroz_projector_hall.jpg",
+  "prompt": "Seamless 35mm live-action New Year holiday cinema sequence with continuous fluid camera motion and zero hard cuts. 0.0-1.8s: Starting directly from the cozy kitchen first frame where the man finishes slicing cucumber beside the fairy-lit winter window, a shimmering swirl of warm golden fairy-light sparks, glowing bokeh embers, and delicate winter snowflakes lifts gracefully from the window garlands and sweeps across the camera lens in a magical golden New Year whirlwind transition. 1.8-4.5s: As the golden sparkle swirl parts fluidly, the camera glides smoothly inside the cinematically lit gold-and-teal village House of Culture hall stage (white wall projection screen, warm golden garlands on terracotta curtains, glowing Christmas tree and cool winter-blue window light on the right). Around the wooden table stand strictly three realistic, charismatic Russian Ded Morozes in deep burgundy velvet coats with thick white fur trim, silver embroidery, and lush white beards: the left Ded Moroz (#2) and center Ded Moroz (#3) playfully pull the wide flat matte-black rectangular office projector OUT of the open red velvet gift sack together, lifting it smoothly out and setting it squarely down onto the wooden table. 4.5-7.0s: Ded Moroz #2 rests his hand warmly beside the black projector smiling knowingly, Ded Moroz #3 holds the crumpled red velvet sack grinning mischievously, and the noticeably taller broad-shouldered Ded Moroz #1 on the right looks down at the projector with comical genuine awe, raising both empty hands open in admiration, settling smoothly into the exact composition and poses of the tail frame. Cinema audio: sparkling magical chime whoosh on the golden transition, playful warm New Year orchestral pizzicato strings and soft celesta, soft velvet fabric rustle, gentle wooden thud as the projector lands on the table, warm quiet chuckles; strictly no spoken words, no gibberish speech. Natural realistic motion, 35mm anamorphic depth of field, rich gold-and-teal film color grading, strictly three people in the hall, no text, no watermarks."
+}

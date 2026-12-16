@@ -1,0 +1,40 @@
+{
+  "clip_id": "clip_02B_place_and_type_4s",
+  "storyboard_slot": "Block 2 Part B: 0:23-0:27 (4s) — Placing flat projector on table & typing message on iPhone",
+  "status": "approved_draft_active",
+  "video_file": "07_approved_videos/clip_02B_place_and_type_4s.mp4",
+  "tool": "omni_ref_video",
+  "draft_model": "kling-video-v4_0_flash",
+  "draft_resolution": "720p",
+  "draft_credits_consumed": 24.0,
+  "draft_generation_id": "AbtSEuSD8U0HOsCjT0Swkk2yHJjtOTfg2S0VVFt77AYmt-plzj9ExS34KWWwA5Zabb6x0aJ0",
+  "recommended_final_upgrade": {
+    "tool": "omni_ref_video",
+    "model": "kling-video-v4_0",
+    "resolution": "1080p",
+    "note": "Re-upload the 2 local reference images via file_upload and run with this exact prompt."
+  },
+  "parameters": {
+    "duration": "4",
+    "aspect_ratio": "16:9",
+    "imageCount": "1",
+    "prefer_multi_shots": "true",
+    "enable_audio": "true",
+    "keepOriginalSound": "false"
+  },
+  "references": [
+    {
+      "slot": "image_1",
+      "prompt_tag": "图片1",
+      "local_path": "02_secret_op_18_33/shot_02_02_projector_in_sack_21_25.jpg",
+      "role": "Start frame: pulling flat black projector out of red sack"
+    },
+    {
+      "slot": "image_2",
+      "prompt_tag": "图片2",
+      "local_path": "02_secret_op_18_33/shot_02_03_snegurochka_solves_25_27.jpg",
+      "role": "Mid state: Woman #1 calmly places projector on table, tall man raises empty hands in awe, then she pulls out phone and types"
+    }
+  ],
+  "prompt": "Live-action Russian New Year comedy film, 16:9, 4 seconds, smooth continuous single-take camera movement (NO jump cuts). Strictly preserve the exact three real people dressed in matching red velvet Ded Moroz coats, hats, and full white fake mustaches locked directly under their noses with curly white beards on their faces, the wide flat matte-black projector, red velvet sack, wooden table, and House of Culture stage of 图片1 and 图片2.\n0-2.0s: Starting from 图片1, the camera glides smoothly around to the LEFT into 图片2 as Woman #1 calmly places the flat black projector onto the wooden table beside the red sack while the tall man raises both empty hands in comical genuine awe and respect.\n2.0-4.0s: Smiling satisfied, Woman #1 pulls out her sleek black iPhone 17 Pro right there at the table and briskly TYPES a message on the glowing screen with her thumbs and taps send, while the bangs woman and the tall man watch her warmly. Audio: soft magical chime when the projector lands on the table, followed by crisp realistic smartphone keyboard typing clicks and a clean message-sent whoosh sound; strictly NO speech. Authentic 35mm Russian cinema, no subtitles, no watermarks."
+}

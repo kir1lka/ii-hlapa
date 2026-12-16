@@ -1,0 +1,14 @@
+{
+  "clip": "part3_projector_blizzard_5s_1080p.mp4",
+  "segment": "0:33-0:38 (Part 3 of 0:20-0:44 cinema rebuild)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AT_oH0nG2Eukc5y5QtegOXk1P-Fj1-_vnWVtdFmxNNJLgalugl0DFJBQpuMtSsO90IOXME0W",
+  "creditsConsumed": 50.0,
+  "duration": "5",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "02_03_cinema_v45_20_44/part2_v2_last_frame.jpg",
+  "tail_image_local": "02_03_cinema_v45_20_44/part3_target_map_start.jpg",
+  "prompt": "Seamless 35mm live-action New Year holiday cinema shot with continuous fluid camera motion and zero hard cuts. 0.0-1.2s: Starting smoothly from the exact first frame inside the steady, stationary gold-and-teal House of Culture hall, the left Ded Moroz (#2) lowers his iPhone and steps slightly aside to the left clearing the center view, while the center Ded Moroz (#3) firmly grips the wide flat matte-black projector on the wooden table with both hands and smoothly rotates it 160 degrees away from camera so its front optical glass lens aims STRICTLY toward the large white wall projection screen behind them (the matte-black rear panel with vents and cable now faces camera). 1.2-2.2s: A second Ded Moroz — the tall right Ded Moroz (#1) — leans in eagerly and presses the power button on top of the turned projector (crisp click sound + warm magical chime hum). Instantly a bright luminous volumetric beam of projection light shoots ONLY out of the front optical lens straight onto the large white wall projection screen, illuminating the glowing snowy winter district map with its golden border contour clearly across the white screen. 2.2-4.0s: The camera glides and accelerates smoothly forward past the three smiling Ded Morozes straight toward the glowing wall screen showing the map; the closer the camera approaches the illuminated map screen, the denser and more dramatic a magical swirling winter snowstorm blizzard of fine white snowflakes, icy frost mist, and sparkling golden embers builds from the edges until the swirling snowstorm fills the entire lens as the camera flies straight into the screen. 4.0-5.0s: Immediately after entering the glowing screen, the swirling snowstorm blizzard parts and clears RAPIDLY outward, revealing the crisp full-screen aerial winter district map with its glowing golden border contour and warm lit left village, settling smoothly and pixel-exact into the exact composition and lighting of the tail frame. Cinema audio: crisp button click, soft projector startup hum, soaring magical winter wind blizzard whoosh with shimmering holiday chimes rising cleanly into warm orchestral strings; strictly NO spoken words, NO voices, NO gibberish. Physically accurate projector beam direction (light exits ONLY from the lens facing the wall screen), strictly three Ded Morozes in the hall, rich 35mm cinema lighting, no watermarks."
+}

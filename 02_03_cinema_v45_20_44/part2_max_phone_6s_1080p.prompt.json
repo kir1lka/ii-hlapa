@@ -1,0 +1,14 @@
+{
+  "clip": "part2_max_phone_6s_1080p.mp4",
+  "segment": "0:27-0:33 (Part 2 of 0:20-0:44 cinema rebuild)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AbygVT55rd1YO0Ed3YWzdQtTjBbGLVbTZb-v5JpAf1Jir3iGMoyG7p30dHNPAdran-5OLzMN",
+  "creditsConsumed": 60.0,
+  "duration": "6",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "02_03_cinema_v45_20_44/part1_last_frame.jpg",
+  "tail_image_local": "02_03_cinema_v45_20_44/kf_02_ots_phone_max20.jpg",
+  "prompt": "Continuous 35mm live-action New Year cinema shot with one smooth fluid Steadicam orbit and zero hard cuts, keeping all three Ded Morozes continuously in frame inside the exact same gold-and-teal cinematically lit House of Culture hall with the wide flat matte-black projector and red velvet sack resting undisturbed on the wooden table. 0.0-2.2s: Starting seamlessly from the exact first frame, the left Ded Moroz (#2) reaches into his burgundy velvet coat and pulls out a sleek matte-black iPhone 17 Pro, holding it in both bare hands as the camera glides smoothly in a continuous arc behind his left shoulder into an over-the-shoulder medium close-up. His right thumb taps quickly and sends the glowing purple invitation message in the dark-mode MAX messenger chat (soft crisp message-send pop sound). 2.2-3.6s: Ded Moroz #2 tilts the glowing full-bleed phone screen slightly toward his two companions (#3 in center-right and tall #1 on far right) as both lean eagerly forward gazing directly at the glowing display. Looking at the screen with a playful warm smile, Ded Moroz #2 speaks clearly in natural Russian with a warm friendly male voice: \"Пока трое.\" 3.6-6.0s: Immediately a lively rapid cascade of three pleasant messenger notification chimes plays as villager reply bubbles appear smoothly on the glowing full-bleed dark-mode MAX chat screen and the counter shows 20 readers, settling seamlessly into the exact framing, crisp full-bleed phone display, and joyful leaning expressions of the tail frame. Looking straight at the glowing phone screen with bright delighted eyes, the center Ded Moroz (#3) exclaims happily in clear natural Russian: \"О, уже двадцать!\" Strict vocal silence immediately after the final word \"двадцать!\" — no extra words, no trailing chatter, no gibberish. Audio: soft warm playful New Year pizzicato strings continuing gently underneath, crisp message send pop, three cheerful notification chimes, clear natural Russian male voices. Strictly three people total, natural human hands with no extra fingers or hands, 35mm anamorphic depth of field, rich gold-and-teal cinema lighting, no watermarks."
+}

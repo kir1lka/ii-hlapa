@@ -1,0 +1,40 @@
+{
+  "clip_id": "clip_02A_conspiracy_to_pull_5s",
+  "storyboard_slot": "Block 2 Part A: 0:18-0:23 (5s) — Conspiracy around sack & pulling flat projector out",
+  "status": "approved_draft_active",
+  "video_file": "07_approved_videos/clip_02A_conspiracy_to_pull_5s.mp4",
+  "tool": "omni_ref_video",
+  "draft_model": "kling-video-v4_0_flash",
+  "draft_resolution": "720p",
+  "draft_credits_consumed": 30.0,
+  "draft_generation_id": "ATM2QCJhysQ3sk1rSKlAhN566yqztOFY1blY1SqcVudV4YRguA2buM0PWE0BCm24QlDG8STz",
+  "recommended_final_upgrade": {
+    "tool": "omni_ref_video",
+    "model": "kling-video-v4_0",
+    "resolution": "1080p",
+    "note": "Re-upload the 2 local reference images via file_upload and run with this exact prompt."
+  },
+  "parameters": {
+    "duration": "5",
+    "aspect_ratio": "16:9",
+    "imageCount": "1",
+    "prefer_multi_shots": "true",
+    "enable_audio": "true",
+    "keepOriginalSound": "false"
+  },
+  "references": [
+    {
+      "slot": "image_1",
+      "prompt_tag": "图片1",
+      "local_path": "02_secret_op_18_33/shot_02_01_conspiracy_sack_18_21.jpg",
+      "role": "Start frame: 3/4 wide-medium shot of all 3 real directors dressed as Ded Morozes around the red sack on bare wooden table"
+    },
+    {
+      "slot": "image_2",
+      "prompt_tag": "图片2",
+      "local_path": "02_secret_op_18_33/shot_02_02_projector_in_sack_21_25.jpg",
+      "role": "End frame: 45-degree right side close-up pulling wide flat matte-black projector upward out of red sack"
+    }
+  ],
+  "prompt": "Live-action Russian New Year comedy film, 16:9, 5 seconds, smooth continuous camera tracking shot (NO jarring cuts). Strictly preserve the exact three real people dressed in matching red velvet Ded Moroz coats, hats, and full white fake mustaches directly under their noses with curly white beards on their faces, the exact House of Culture stage, wooden table, and red velvet sack of 图片1 and 图片2. Starts from 图片1 (3/4 medium shot around the bare wooden table with only the plump red sack): the three costumed Ded Morozes conspire playfully and untie the golden drawstrings while the camera glides in a smooth orbital arc to the RIGHT and pushes closer right into the exact 45-degree right side-angle composition of 图片2. As the camera orbits smoothly into place, the tall man reaches inside the red sack and pulls upward with comical determined effort on the wide flat matte-black office projector from 图片2 while the woman on the left holds the red sack open with both hands helping him tug it free, and the bangs woman watches smiling. Audio: playful intriguing New Year pizzicato holiday music with realistic velvet fabric rustling; strictly NO speech. Authentic 35mm Russian cinema, no subtitles, no watermarks."
+}
