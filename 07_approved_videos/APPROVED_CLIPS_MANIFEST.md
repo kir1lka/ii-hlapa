@@ -16,15 +16,15 @@
 | **19–24 (Блок 6)** | `video_06_01..05b_*_1080p*.mp4` | `1:22.33–1:43.96` | Отъезд (`6.1`) → плавный Polaroid с расфокусом/бликом (`6.2 v2 obsion`) → Печать (`6.3 v2`) → Снятие бород (`6.4`) → «С Новым годом!» (`6.5a`) → Современные 7.5-сек титры с плашками сёл (`6.5b v2 obsion`) | ✅ Утверждён (`1080p`) | 21.6 с | `kling-video-v4_5_preview` (`1080p`) + локальный `obsion` (`0` кр.) | 130 (`40+30×3`, `6.3 v2` = 30 кр.) | `video_06_*.prompt.json` |
 
 ## Финальные собранные мастера (`obsion-motion-skill-v2`)
-- **Проект «Стрелецкое» — финальный мастер (`1:43.96`, `2495` к., `1920×1080`, `16:9`, `24.000 fps`, `CRF 14`, `-14.1 LUFS / -1.0 dBTP`, `0` вспышек):** `08_assembled_draft/STRELETSKOYE_FINAL_1080p_obsion.mp4` (`249.5 MiB`)
-- **Проект «Стрелецкое» — веб-копия для GitHub (`<100 MiB`):** `08_assembled_draft/STRELETSKOYE_FINAL_1080p_obsion_web.mp4` (`91.2 MiB`)
+- **Проект «Стрелецкое» — финальный мастер (`1:43.92`, `2494` к., `1920×1080`, `16:9`, `24.000 fps`, `CRF 14`, `-14.2 LUFS / -1.0 dBTP`, `0` вспышек):** `08_assembled_draft/STRELETSKOYE_FINAL_1080p_obsion.mp4` (`249.1 MiB`)
+- **Проект «Стрелецкое» — веб-копия для GitHub (`<100 MiB`):** `08_assembled_draft/STRELETSKOYE_FINAL_1080p_obsion_web.mp4` (`90.9 MiB`)
 - **Архив вехи «Стрелецкое»:** `07_approved_videos/milestone_streletskoye_approved/`
-- **Новые клипы проекта «Стрелецкое» (`kling-video-v4_5_preview`, `1080p`, `250.0` кр., баланс `1099.0` кр.):**
+- **Новые клипы проекта «Стрелецкое» (`kling-video-v4_5_preview`, `1080p`, `290.0` кр. суммарно с правкой `6.1 v2`, баланс `1059.0` кр.):**
   - `video_04_06b_streletskoye_dk_3s_1080p.mp4` (`30` кр.) — подход семьи к фасаду Стрелецкого ДК
   - `video_05_03_seats_streletskoye_3s_1080p.mp4` (`30` кр.) — мальчик в заячьих ушках в терракотовом зале («Ух ты!»)
   - `video_05_04a_faces_boy_streletskoye_3s_1080p.mp4` и `video_05_04b_faces_elder_streletskoye_3s_1080p.mp4` (`60` кр.) — крупные планы в отблесках экрана
   - `video_05_05a_hall_screen_streletskoye_3s_1080p.mp4` и `video_05_05b_front_row_streletskoye_3s_1080p.mp4` (`60` кр.) — зал с экраном/терракотовыми шторами и первый ряд
-  - `video_06_01_audience_streletskoye_4s_1080p.mp4` (`40` кр.) — отъезд на общий снимок всего терракотового зала
+  - `video_06_01_audience_streletskoye_4s_1080p_v2.mp4` + `_dolly.mp4` (`40` кр.) — зафиксированный зал без деформации стен + плавный оптический отъезд `1.12× → 1.00×` *(заменяет старый `6.1` с `tail_image`)*
   - `video_06_02_snapshot_streletskoye_2_5s_1080p.mp4` (`0` кр., `obsion`) — плавный Polaroid с расфокусом и бликом
   - `video_06_03_printer_streletskoye_3s_1080p.mp4` (`30` кр.) — печать нового снимка зала в принтере
 - *(Предыдущий мастер Дмитриевки: `08_assembled_draft/FINAL_MOVIE_FULL_1080p_obsion.mp4` / `_web.mp4`, архив в `07_approved_videos/milestone_full_film_approved/`.)*
