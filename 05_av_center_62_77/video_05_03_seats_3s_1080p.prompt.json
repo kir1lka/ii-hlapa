@@ -1,0 +1,15 @@
+{
+  "clip": "video_05_03_seats_3s_1080p.mp4",
+  "scene": "5.3 Стрелецкое. «Ух ты!» (first_image only, anti-teleport)",
+  "segment": "1:10-1:13",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AbjDKBOFFsOrEIVxLgvn7_0oqRchEpFe9Nx5rqzaj9p8yFUxRa6MIF2BnndhTMnK5mqloNBW",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "05_av_center_62_77/shot_05_03_seats_start.jpg",
+  "tail_image_local": null,
+  "prompt": "Single-take widescreen 16:9 Russian live-action New Year family cinema inside the real Streletskoye village auditorium with burgundy fabric chairs, 35mm anamorphic film look, STEADY CAMERA gently easing slightly closer at child eye level (ZERO cuts, ZERO seat warping, ZERO teleporting). Preserve the exact faces, bunny-vest costume, white-and-pink plush bunny ears, smiling mother holding his folded yellow coat and blue pom-pom hat, girl in sparkle snowflake dress at left, burgundy seats, framed paintings, and string-lit rear curtain from the first frame. 0.0-1.3s: Starting smoothly from the exact first frame, the excited little boy steps gracefully onto the burgundy auditorium seat cushion right beside his mother and settles happily down onto the seat with a cheerful bounce while his mother affectionately rests a hand near him. 1.3-2.1s: Around them the background villagers finish settling into seats and the room overhead lighting dims warmly down, while soft shimmering blue-silver starlight glow from the unseen projection screen bathes the boy's wide eyes and rosy cheeks. 2.1-3.0s: Gazing upward toward the unseen screen in pure breathless childhood awe, the little boy opens his mouth and exclaims softly with bright wonder in clear natural Russian child voice: \"Ух ты!\" Strict vocal silence immediately after \"Ух ты!\" — zero extra words, zero adult speech. Audio: soft fabric and folding seat rustle, hush of darkened cinema, clear child exclamation \"Ух ты!\", gentle magical celesta note; strictly NO subtitles or watermarks."
+}

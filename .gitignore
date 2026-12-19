@@ -4,5 +4,5 @@ desktop.ini
 *.tmp
 *.bak
 ~$*.docx
-# Heavy CRF-14 local masters (>100MB GitHub limit); GitHub uses *_obsion_web.mp4 (<50MB)
-*_MASTER_1080p_obsion.mp4
+# Heavy CRF-14 local masters (>100MB GitHub limit); GitHub uses *_obsion_web.mp4 (<100MB)
+*_1080p_obsion.mp4

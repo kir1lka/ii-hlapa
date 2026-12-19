@@ -1,0 +1,15 @@
+{
+  "clip": "video_06_01_audience_4s_1080p.mp4",
+  "scene": "6.1 Весь зал в одном кадре (реальный зал Дмитриевки)",
+  "segment": "1:21-1:25",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AYqTOa7Qiiz57c-9W6HglDISA8ngTCPtGp44AFChrLkj-h_bBQJD8QppU4pd-CBfMMC5v10d",
+  "creditsConsumed": 40.0,
+  "duration": "4",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "06_finale_77_90/shot_06_01_audience_start.jpg",
+  "tail_image_local": "06_finale_77_90/shot_06_01_audience_end.jpg",
+  "prompt": "Single-take widescreen 16:9 Russian live-action New Year family cinema inside the REAL modest sage-green Dmitrievka House of Culture auditorium, 35mm anamorphic film look. Preserve 100% of the exact front-row characters, knitwear, expressions, light-grey rounded-back fabric seats with wooden armrests, sage-green painted walls, right pillar, white Armstrong ceiling, ceiling projector light, Christmas tree, and festive garlands from the first and tail frames. 0.0-1.0s: Starting smoothly from the exact first frame, the joyful front row looks warmly toward the camera-axis screen with beaming smiles. 1.0-3.2s: A smooth steady central dolly pull-back moves straight backward down the center marble-tiled aisle without tilting or morphing, smoothly revealing the full legs, winter boots, light-grey marble floor, side aisle, and every seated smiling villager row behind them while everyone stays neatly seated in place turning happily toward camera for a group portrait. 3.2-4.0s: The camera glides gently to a complete calm stop on the exact wide symmetrical group-photo composition of the tail frame as everyone holds warm natural smiles. Cinema audio: gentle fading theater chuckles, warm festive New Year orchestral strings swelling richly; strictly NO shutter click, NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}

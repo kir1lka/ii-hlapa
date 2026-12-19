@@ -1,0 +1,15 @@
+{
+  "clip": "video_05_02_projector_3s_1080p.mp4",
+  "scene": "5.2 Алексеевка. Первый луч",
+  "segment": "1:07-1:10",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AfOAQJXmWerPn2AdXgDgT_8eT_wPRAFrMq9N2IOu2nvYO-Tb3LcxaheqnbMeuwlB7XIHnl3i",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "05_av_center_62_77/shot_05_02_projector_start.jpg",
+  "tail_image_local": "05_av_center_62_77/shot_05_02_projector_end.jpg",
+  "prompt": "Single-take widescreen 16:9 Russian live-action New Year family cinema inside the real Alekseyevka village auditorium, 35mm anamorphic film look, STEADY CAMERA with only an imperceptible subtle tilt toward the screen (ZERO cuts, ZERO warping). Preserve the exact ceiling-mounted black projector at upper left, terracotta auditorium seats with seated villagers seen from behind, copper-draped walls, white screen, and glowing Christmas tree on the right from the first and tail frames. 0.0-1.0s: Starting smoothly from the exact first frame, the warm overhead ceiling light panels fade softly down to darkness while the delicate festive string garlands and Christmas tree remain gently lit. 1.0-2.0s: A soft mechanical relay click sounds as the ceiling projector fan begins to hum quietly; bright luminous projection light activates cleanly ONLY out of the front optical glass lens facing the screen, forming a realistic widening volumetric cone of dusty cinema light passing high over the audience heads. 2.0-3.0s: Soft deep-blue starry Milky Way cosmos gradually emerges onto the white projection screen without any harsh white flash or flicker, landing pixel-exact onto the glowing starry auditorium of the tail frame. Cinema audio: gentle relay click, quiet projector fan hum, soft magical celesta shimmer and warm festive New Year orchestral pad; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}

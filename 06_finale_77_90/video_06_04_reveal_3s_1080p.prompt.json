@@ -1,0 +1,15 @@
+{
+  "clip": "video_06_04_reveal_3s_1080p.mp4",
+  "scene": "6.4 Кто прятался под бородами? (снятие грима → реальные лица)",
+  "segment": "1:30-1:32 (trimmed cleanly on gesture in master)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AVhaU-3XyzWyz7mgKxwStN-6Hjr2LeKSNICuGSt3MO9LA-ZMSWXBG8FtmrExAHEq-itQury_",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "06_finale_77_90/shot_06_04_reveal_start.jpg",
+  "tail_image_local": "06_finale_77_90/shot_06_04_reveal_end.jpg",
+  "prompt": "Widescreen 16:9 Russian live-action New Year family comedy reveal shot at eye level inside the warm festive House of Culture stage, 35mm cinema look, LOCKED STATIC CAMERA (ZERO background or coat shift). Keep the exact room (white wall screen, golden garlands, terracotta curtains, glowing Christmas tree), exact burgundy silver-embroidered velvet coats with white fur trim, and strict left-to-right height/identity alignment from the first and tail frames. 0.0-1.1s: Starting seamlessly from the exact first frame, the tallest Ded Moroz on the right gently finishes tucking the instant winter-tree-back photo neatly into his chest pocket while all three costumed Ded Moroz characters raise both hands firmly to their red fur-trimmed hats and lush white theatrical beards. 1.1-1.9s: In synchronized playful theatrical motion, all three lift off their red hats and thick white fake beards/wigs together, briefly passing the fluffy fur cuffs and beards across in front of their chins as a clean visual wipe, revealing the EXACT real smiling organizers underneath (wavy-haired woman on left, smiling woman with straight bangs in center, tall short-haired man on right, still keeping their burgundy velvet coats on and holding their removed hats and beards neatly against their chests). 1.9-3.0s: Lowering the removed hats and beards neatly in both hands, all three beam warmly with playful proud smiles toward camera, settling pixel-exact onto the tail frame. Cinema audio: soft festive cloth and fur rustle, playful upbeat comedic New Year pizzicato musical reveal sting; strictly NO spoken words, NO dialogue, NO gibberish, NO subtitles or watermarks."
+}

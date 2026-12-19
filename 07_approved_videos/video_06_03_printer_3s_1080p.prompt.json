@@ -1,0 +1,15 @@
+{
+  "clip": "video_06_03_printer_3s_1080p.mp4",
+  "scene": "6.3 Снимок в руке Деда Мороза (обновлённый снимок реального зала)",
+  "segment": "1:27-1:30",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AQSoG0amGqlzQSkfhKz9T-dd8gR7nkz2npXmYrvtZNZZdgIQ_VQxNmegJhU1mcFTFOGwMJLP",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "06_finale_77_90/shot_06_03_printer_start.jpg",
+  "tail_image_local": "06_finale_77_90/shot_06_03_printer_end.jpg",
+  "prompt": "Single-take macro widescreen 16:9 Russian live-action New Year film close-up on the warm wooden table inside the glowing House of Culture stage, 35mm cinema look with warm golden fairy-light bokeh and decorated Christmas tree in soft background. Preserve the exact ivory compact photo printer, wooden grain table, red velvet Santa hat resting on right, and printed audience photograph of the real sage-green Dmitrievka hall from the first and tail frames. 0.0-1.4s: Starting smoothly from the exact first frame, the ivory printer quietly whirs and steadily feeds the single white-bordered audience photograph cleanly forward out of its front black slot until the full printed photo of the Dmitrievka auditorium sits clearly exposed. 1.4-2.3s: A Ded Moroz hand in a burgundy silver-embroidered velvet sleeve with thick white fur cuff enters naturally from the right, gently pinches the right white border of the printed photograph with thumb and fingers, and lifts the single print cleanly upward without bending or distorting the printed audience faces. 2.3-3.0s: Holding the printed photograph steady at eye height in front of the printer, camera settles pixel-exact onto the tail frame showing the crisp printed sage-green auditorium photo held cleanly by the thumb. Cinema audio: steady quiet printer paper-feed whir, soft mechanical stop click, crisp gentle photo paper rustle, soft velvet cuff brush, warm festive New Year orchestral strings continuing softly underneath; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}

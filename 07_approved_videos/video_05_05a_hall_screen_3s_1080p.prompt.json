@@ -1,0 +1,15 @@
+{
+  "clip": "video_05_05a_hall_screen_3s_1080p.mp4",
+  "scene": "5.5a Один сеанс — реальный зал Дмитриевки (экран, first_image only)",
+  "segment": "1:17-1:19 (trimmed to ~1.8s in master; VO laid on PC)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AarNtChPeWA9yVCzX2ab1vgqHovkn7HSDwguh2O5Wa2dLcZVak75WRqt90pR1WmiMMmoNvSI",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "05_av_center_62_77/shot_05_05_together_start.jpg",
+  "tail_image_local": null,
+  "prompt": "Single-take widescreen 16:9 Russian live-action New Year family cinema inside the REAL modest sage-green Dmitrievka House of Culture auditorium from the first frame, 35mm anamorphic film look, smooth gentle forward dolly glide down the center aisle toward the glowing projection screen (strictly ZERO cuts, ZERO architectural morphing). Preserve 100% of the real Dmitrievka interior: sage-green painted walls, dimmed white Armstrong grid ceiling, black ceiling-mounted projector casting a delicate dust-lit beam, low wooden stage with black speakers, glowing modest Christmas tree on the right, light-grey rounded-back fabric seats with wooden armrests, and rural villagers watching quietly from behind. On the large projection screen, the blazing golden sunrise crests further along the curved horizon of blue planet Earth above twinkling stars as a child in the front row gently raises a hand in wonder pointing at the rising sun. Cinema audio: quiet awed theater murmur, uplifting soaring New Year orchestral strings; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}

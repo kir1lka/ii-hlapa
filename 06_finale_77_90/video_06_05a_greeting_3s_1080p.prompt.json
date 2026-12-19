@@ -1,0 +1,15 @@
+{
+  "clip": "video_06_05a_greeting_3s_1080p.mp4",
+  "scene": "6.5a «С Новым годом!» (first_image only, 3 реальных организатора)",
+  "segment": "1:32-1:34 (followed by 10f dissolve to title card on PC)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AYtEwWBxYf0NqDtDhSk9QY4qearWw2stJUDZMJ5Uz6HP-SEBW73HGkQ7Vk9uYGb2arKQxp-J",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "06_finale_77_90/shot_06_05_greeting_start.jpg",
+  "tail_image_local": null,
+  "prompt": "Single-take widescreen 16:9 close-up New Year finale portrait inside the warm festive House of Culture stage, 35mm anamorphic cinema look, STEADY CAMERA (ZERO cuts, ZERO extra people or morphing). Preserve the exact faces, joyful smiles, playful winks, burgundy silver-embroidered velvet coats, removed Santa hats and white beards held in front, and small instant photo peeking out of the man's chest pocket from the first frame. 0.0-1.0s: Starting smoothly from the exact first frame, the two cheerful women and tall smiling man lean happily together looking straight into the camera lens with bright twinkling eyes and affectionate playful winks. 1.0-2.4s: Beaming warmly straight into camera together in joyful celebratory unison, all three say warmly and clearly in cheerful natural Russian voices: \"С Новым годом!\" 2.4-3.0s: All three hold radiant genuine smiles toward camera as warm celebratory New Year orchestral music swells to a bright final chord. Strict vocal silence immediately after the final word \"годом!\" — strictly NO extra words, NO trailing chatter, NO subtitles or watermarks."
+}

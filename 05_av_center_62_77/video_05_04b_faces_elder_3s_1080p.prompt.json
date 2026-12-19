@@ -1,0 +1,15 @@
+{
+  "clip": "video_05_04b_faces_elder_3s_1080p.mp4",
+  "scene": "5.4b Звёзды в глазах — пожилая пара (first_image only, anti-morph)",
+  "segment": "1:15-1:17 (trimmed to 2.0s in master; VO laid on PC)",
+  "model": "kling-video-v4_5_preview",
+  "tool": "image_to_video",
+  "generationId": "AQKiKw2PTI31jiGknRTULJGQqGnPgJLfseQ7F1W3MLXlYweFNFwUqRDNXmRktnd0_Y-mz3ol",
+  "creditsConsumed": 30.0,
+  "duration": "3",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "first_image_local": "05_av_center_62_77/shot_05_04_faces_end.jpg",
+  "tail_image_local": null,
+  "prompt": "Single-take intimate 35mm close-up reaction shot inside the darkened village cinema from the first frame, shallow depth of field (f/1.8), STEADY CAMERA with gentle emotional micro-drift (strictly ZERO cuts, ZERO face morphing). Starting from the exact first frame, the warm smiling elderly Russian grandfather looks up toward the unseen cinema screen with genuine wonder and joyful tears-of-joy warmth in his eyes, while the loving elderly grandmother wearing her patterned floral Russian shawl over her shoulders gently turns from looking at him to glance warmly up toward the glowing screen, sharing his bright happy smile. Soft golden sunrise glow from the off-camera cinema screen washes delicately across their faces and twinkling eyes. Cinema audio: quiet enchanted theater ambience, warm rich emotional New Year orchestral strings continuing smoothly underneath; strictly NO spoken words, NO voices, NO gibberish, NO subtitles or watermarks."
+}
